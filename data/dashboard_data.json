@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:18:00.228738+09:00",
+  "generated_at": "2026-12-16T18:28:25.596676+09:00",
   "today": "2026-12-16",
   "week_dates": [
     "2026-12-16",
@@ -40,7 +40,7 @@
       "height_cm": 159,
       "cup_size": "E",
       "first_seen": "2026-03-18 08:30:22",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"レジェンド級セラピスト\", \"業界殿堂入り\", \"五つ星★\", \"事前予約必須\"]"
     },
@@ -106,7 +106,7 @@
       "height_cm": 172,
       "cup_size": "C",
       "first_seen": "2026-03-26 06:39:51",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"女性的魅力♡\", \"視線♡奪われる\", \"20代オトナ女子\", \"異彩を放つ淑女\"]"
     },
@@ -128,7 +128,7 @@
       "height_cm": 150,
       "cup_size": "C",
       "first_seen": "2026-03-16 10:32:06",
-      "last_seen": "2026-12-11 03:48:54",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"美オーラ♡\", \"濃密な２人だけの時間♡\", \"甘く攻める小悪魔な指先\", \"麗らかで美艶\"]"
     },
@@ -183,7 +183,7 @@
       "height_cm": 153,
       "cup_size": "G",
       "first_seen": "2026-03-19 06:35:18",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"殿方歓喜Gカップ美女\", \"上品な雰囲気\", \"これぞ究極の癒し!!\", \"事前予約必須\"]"
     },
@@ -249,7 +249,7 @@
       "height_cm": 150,
       "cup_size": "C",
       "first_seen": "2026-03-20 06:03:43",
-      "last_seen": "2026-12-13 18:01:17",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"癒しクイーン\"]"
     },
@@ -381,7 +381,7 @@
       "height_cm": 156,
       "cup_size": "E",
       "first_seen": "2026-03-18 08:30:22",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"イタズラ好き\", \"指名本数上位\", \"これぞ究極の癒し!!\", \"事前予約必須\"]"
     },
@@ -403,7 +403,7 @@
       "height_cm": 143,
       "cup_size": "F",
       "first_seen": "2026-03-19 06:35:18",
-      "last_seen": "2026-12-15 00:20:50",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"ギャップ施術に翻弄♡\", \"女性らしい曲線美\", \"萌えあがるマブイ淑女\"]"
     },
@@ -447,7 +447,7 @@
       "height_cm": 152,
       "cup_size": "I",
       "first_seen": "2026-03-16 10:32:06",
-      "last_seen": "2026-12-11 03:48:54",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"高揚感MAX\", \"釘付け間違いナシ\", \"視線♡奪われる\", \"男受けは必然的♡\", \"事前予約必須\"]"
     },
@@ -491,7 +491,7 @@
       "height_cm": 162,
       "cup_size": "D",
       "first_seen": "2026-03-22 06:25:52",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"女性的魅力♡\", \"心地よいひと時お約束\", \"知れば知るほど魅力的\"]"
     },
@@ -502,7 +502,7 @@
       "height_cm": 163,
       "cup_size": "E",
       "first_seen": "2026-09-07 06:08:28",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"オ・ト・ナの魅力♡\", \"ほっと一息癒し系\", \"明るく気さくな女性\", \"事前予約必須\"]"
     },
@@ -527,6 +527,17 @@
       "last_seen": "2026-12-15 00:20:50",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"伝説級の美尻\", \"夜の彼女\", \"FカップはフルーティーのF\"]"
+    },
+    {
+      "therapist_id": 271,
+      "name": "柊",
+      "age": 30,
+      "height_cm": 157,
+      "cup_size": "G",
+      "first_seen": "2026-12-16 15:03:07",
+      "last_seen": "2026-12-16 18:28:23",
+      "is_active": 1,
+      "tags": "[\"NEW\", \"３０代オトナ女子\", \"ふわふわ巨乳\", \"きれいなG胸\"]"
     },
     {
       "therapist_id": 29,
@@ -579,7 +590,7 @@
       "height_cm": 153,
       "cup_size": "E",
       "first_seen": "2026-11-26 11:41:35",
-      "last_seen": "2026-12-11 19:49:00",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"NEW\", \"高揚感MAX\", \"癒しの女神\", \"彼女にしたい系\", \"男受けは必然的♡\"]"
     },
@@ -667,7 +678,7 @@
       "height_cm": 174,
       "cup_size": "G",
       "first_seen": "2026-03-16 10:32:06",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"美人魔術師\", \"華奢×爆乳\", \"事前予約必須\"]"
     },
@@ -678,7 +689,7 @@
       "height_cm": 151,
       "cup_size": "D",
       "first_seen": "2026-03-21 06:30:48",
-      "last_seen": "2026-11-22 01:18:57",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"４０代オトナ女子\", \"和風の美しさ\", \"万感の包容力\", \"丁寧で接客レベチ\", \"事前予約必須\"]"
     },
@@ -755,7 +766,7 @@
       "height_cm": 158,
       "cup_size": "E",
       "first_seen": "2026-03-28 03:11:25",
-      "last_seen": "2026-12-13 03:46:11",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"４０代オトナ女子\", \"ホスピタリティ溢れてます\", \"反則級の愛くるしさ\", \"抑えられないこの昂ぶり\"]"
     },
@@ -777,7 +788,7 @@
       "height_cm": 160,
       "cup_size": "E",
       "first_seen": "2026-03-20 06:03:43",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"真心たーっぷり\", \"均整取れた美しさ\", \"男のロマン♪\"]"
     },
@@ -843,7 +854,7 @@
       "height_cm": 164,
       "cup_size": "D",
       "first_seen": "2026-03-18 08:30:22",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"見惚れる美貌\", \"正統派美人\", \"美しきボディライン♡\"]"
     },
@@ -909,7 +920,7 @@
       "height_cm": 152,
       "cup_size": "C",
       "first_seen": "2026-03-22 06:25:52",
-      "last_seen": "2026-12-09 21:25:28",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"微笑みの天使\", \"ハマらず居られるか？！\", \"ヒートアップ熱々です\"]"
     },
@@ -942,7 +953,7 @@
       "height_cm": 158,
       "cup_size": "G",
       "first_seen": "2026-04-15 06:25:38",
-      "last_seen": "2026-12-07 18:33:17",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"４０代オトナ女子\", \"SでもありMでもあり\", \"きれいなG胸\", \"逸材襲来 ‼\", \"癖になる淑女感♡\"]"
     },
@@ -1008,7 +1019,7 @@
       "height_cm": 152,
       "cup_size": "E",
       "first_seen": "2026-05-29 06:57:05",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"万感の包容力\", \"穏やかな雰囲気\", \"しっとり優しい系\", \"穏和に尽くす\", \"至福のひととき\"]"
     },
@@ -1019,7 +1030,7 @@
       "height_cm": 165,
       "cup_size": "F",
       "first_seen": "2026-03-26 06:39:51",
-      "last_seen": "2026-12-13 18:01:17",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"４０代オトナ女子\", \"美しきビーナス\", \"女優フェイス\", \"心が満たされる\", \"事前予約必須\"]"
     },
@@ -1030,7 +1041,7 @@
       "height_cm": 160,
       "cup_size": "G",
       "first_seen": "2026-03-18 08:30:22",
-      "last_seen": "2026-12-16 00:17:58",
+      "last_seen": "2026-12-16 18:28:23",
       "is_active": 1,
       "tags": "[\"３０代オトナ女子\", \"完！全！に虜に\", \"圧倒的リピート率\", \"ウルトラGカップ\", \"事前予約必須\"]"
     },
@@ -1048,314 +1059,59 @@
   ],
   "weekly_schedules": [
     {
-      "id": 6139,
-      "therapist_id": 253,
+      "id": 6163,
+      "therapist_id": 131,
       "schedule_date": "2026-12-16",
       "location": "赤羽ルーム",
-      "start_time": "16:00",
-      "end_time": "23:00",
+      "start_time": "11:00",
+      "end_time": "27:00",
       "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "大谷",
-      "age": 28,
-      "height_cm": 162,
-      "cup_size": "C",
-      "tags": "[\"無邪気な笑顔と大人びた魅力\", \"華奢な美魔女\", \"癒し♡おっとり\", \"ドキドキが止まりません\"]"
-    },
-    {
-      "id": 6140,
-      "therapist_id": 5,
-      "schedule_date": "2026-12-16",
-      "location": "蕨ルーム",
-      "start_time": "19:00",
-      "end_time": "26:00",
-      "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "梅澤",
-      "age": 30,
-      "height_cm": 164,
-      "cup_size": "F",
-      "tags": "[\"３０代オトナ女子\", \"業界殿堂入り\", \"乳神様が宿ってる\", \"高リピート率\"]"
-    },
-    {
-      "id": 6141,
-      "therapist_id": 205,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": "19:00",
-      "end_time": "26:00",
-      "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "西沢",
-      "age": 35,
-      "height_cm": 159,
-      "cup_size": "D",
-      "tags": "[\"３０代オトナ女子\", \"優しい雰囲気\", \"愛嬌☆魅力的\", \"色気抜群\"]"
-    },
-    {
-      "id": 6142,
-      "therapist_id": 159,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": "19:00",
-      "end_time": "29:00",
-      "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "日比野",
-      "age": 35,
-      "height_cm": 162,
-      "cup_size": "D",
-      "tags": "[\"女性的魅力♡\", \"心地よいひと時お約束\", \"知れば知るほど魅力的\"]"
-    },
-    {
-      "id": 6143,
-      "therapist_id": 259,
-      "schedule_date": "2026-12-16",
-      "location": "蕨ルーム",
-      "start_time": "21:00",
-      "end_time": "29:00",
-      "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "氷川",
-      "age": 26,
-      "height_cm": 161,
-      "cup_size": "D",
-      "tags": "[\"高揚感MAX\", \"”美形”セラピ\", \"控えめにいっても最高\"]"
-    },
-    {
-      "id": 6144,
-      "therapist_id": 182,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": "21:00",
-      "end_time": "26:00",
-      "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "三葉",
-      "age": 28,
-      "height_cm": 172,
-      "cup_size": "C",
-      "tags": "[\"女性的魅力♡\", \"視線♡奪われる\", \"20代オトナ女子\", \"異彩を放つ淑女\"]"
-    },
-    {
-      "id": 6145,
-      "therapist_id": 192,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": "22:00",
-      "end_time": "29:00",
-      "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "夢乃",
-      "age": 35,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "高宮",
+      "age": 43,
       "height_cm": 165,
       "cup_size": "F",
-      "tags": "[\"３０代オトナ女子\", \"凛とした美しさ\", \"魅力的な感性\", \"穏やかな雰囲気\"]"
+      "tags": "[\"４０代オトナ女子\", \"美しきビーナス\", \"女優フェイス\", \"心が満たされる\", \"事前予約必須\"]"
     },
     {
-      "id": 6146,
-      "therapist_id": 231,
+      "id": 6164,
+      "therapist_id": 169,
       "schedule_date": "2026-12-16",
       "location": "赤羽ルーム",
-      "start_time": "22:00",
-      "end_time": "25:00",
+      "start_time": "11:00",
+      "end_time": "20:00",
       "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "駒井",
-      "age": 30,
-      "height_cm": 152,
-      "cup_size": "E",
-      "tags": "[\"万感の包容力\", \"穏やかな雰囲気\", \"しっとり優しい系\", \"穏和に尽くす\", \"至福のひととき\"]"
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "五野上",
+      "age": 36,
+      "height_cm": 150,
+      "cup_size": "C",
+      "tags": "[\"３０代オトナ女子\", \"美オーラ♡\", \"濃密な２人だけの時間♡\", \"甘く攻める小悪魔な指先\", \"麗らかで美艶\"]"
     },
     {
-      "id": 6147,
-      "therapist_id": 241,
+      "id": 6165,
+      "therapist_id": 172,
       "schedule_date": "2026-12-16",
       "location": "赤羽ルーム",
-      "start_time": "23:00",
-      "end_time": "28:00",
+      "start_time": "15:30",
+      "end_time": "24:00",
       "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "樹里",
-      "age": 42,
-      "height_cm": 163,
-      "cup_size": "F",
-      "tags": "[\"４０代オトナ女子\", \"屈指のない笑顔\", \"オ・ト・ナの魅力♡\", \"妖艶な四十路\", \"FカップはフルーティーのF\"]"
-    },
-    {
-      "id": 6148,
-      "therapist_id": 18,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "高柳",
-      "age": 30,
-      "height_cm": 160,
-      "cup_size": "G",
-      "tags": "[\"３０代オトナ女子\", \"完！全！に虜に\", \"圧倒的リピート率\", \"ウルトラGカップ\", \"事前予約必須\"]"
-    },
-    {
-      "id": 6149,
-      "therapist_id": 111,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "岩崎",
-      "age": 30,
-      "height_cm": 156,
-      "cup_size": "E",
-      "tags": "[\"３０代オトナ女子\", \"イタズラ好き\", \"指名本数上位\", \"これぞ究極の癒し!!\", \"事前予約必須\"]"
-    },
-    {
-      "id": 6150,
-      "therapist_id": 110,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "佐伯",
-      "age": 33,
-      "height_cm": 153,
-      "cup_size": "G",
-      "tags": "[\"３０代オトナ女子\", \"殿方歓喜Gカップ美女\", \"上品な雰囲気\", \"これぞ究極の癒し!!\", \"事前予約必須\"]"
-    },
-    {
-      "id": 6151,
-      "therapist_id": 129,
-      "schedule_date": "2026-12-16",
-      "location": "蕨ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "真琴",
-      "age": 35,
-      "height_cm": 160,
-      "cup_size": "E",
-      "tags": "[\"３０代オトナ女子\", \"真心たーっぷり\", \"均整取れた美しさ\", \"男のロマン♪\"]"
-    },
-    {
-      "id": 6152,
-      "therapist_id": 48,
-      "schedule_date": "2026-12-16",
-      "location": "蕨ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "水原",
-      "age": 38,
-      "height_cm": 174,
-      "cup_size": "G",
-      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"美人魔術師\", \"華奢×爆乳\", \"事前予約必須\"]"
-    },
-    {
-      "id": 6153,
-      "therapist_id": 249,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "春乃",
-      "age": 31,
-      "height_cm": 163,
-      "cup_size": "E",
-      "tags": "[\"３０代オトナ女子\", \"オ・ト・ナの魅力♡\", \"ほっと一息癒し系\", \"明るく気さくな女性\", \"事前予約必須\"]"
-    },
-    {
-      "id": 6154,
-      "therapist_id": 263,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "神木",
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "川村",
       "age": 32,
-      "height_cm": 162,
-      "cup_size": "D",
-      "tags": "[\"NEW\", \"３０代オトナ女子\", \"飾らず気取らない\", \"伝説の幕開け\", \"事前予約必須\"]"
-    },
-    {
-      "id": 6155,
-      "therapist_id": 85,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "夏川",
-      "age": 35,
-      "height_cm": 154,
-      "cup_size": "D",
-      "tags": "[\"３０代オトナ女子\", \"飾らず気取らない\", \"芸術的なボディライン\", \"おもてなし力♡\"]"
-    },
-    {
-      "id": 6156,
-      "therapist_id": 4,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "高橋",
-      "age": 30,
-      "height_cm": 163,
+      "height_cm": 143,
       "cup_size": "F",
-      "tags": "[\"３０代オトナ女子\", \"他店様人気セラピスト\", \"衝撃走る”Fカップ”\", \"攻めすぎ注意報発令\"]"
+      "tags": "[\"３０代オトナ女子\", \"ギャップ施術に翻弄♡\", \"女性らしい曲線美\", \"萌えあがるマブイ淑女\"]"
     },
     {
-      "id": 6157,
-      "therapist_id": 60,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "花山",
-      "age": 33,
-      "height_cm": 162,
-      "cup_size": "D",
-      "tags": "[\"３０代オトナ女子\", \"美脚♡美人\", \"人一倍強い癒し\", \"甘く攻める小悪魔な指先\"]"
-    },
-    {
-      "id": 6158,
-      "therapist_id": 267,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "田所",
-      "age": 29,
-      "height_cm": 160,
-      "cup_size": "H",
-      "tags": "[\"穏やかな雰囲気\", \"釘付け間違いナシ\", \"控えめにいっても最高\", \"驚異のHカップ\"]"
-    },
-    {
-      "id": 6159,
+      "id": 6166,
       "therapist_id": 141,
       "schedule_date": "2026-12-16",
       "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
+      "start_time": "17:30",
+      "end_time": "22:30",
+      "is_fully_booked": 0,
+      "scraped_at": "2026-12-16 18:26:20",
       "therapist_name": "綾野",
       "age": 38,
       "height_cm": 164,
@@ -1363,14 +1119,254 @@
       "tags": "[\"３０代オトナ女子\", \"見惚れる美貌\", \"正統派美人\", \"美しきボディライン♡\"]"
     },
     {
-      "id": 6160,
+      "id": 6167,
+      "therapist_id": 159,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": "18:00",
+      "end_time": "28:00",
+      "is_fully_booked": 0,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "日比野",
+      "age": 35,
+      "height_cm": 162,
+      "cup_size": "D",
+      "tags": "[\"女性的魅力♡\", \"心地よいひと時お約束\", \"知れば知るほど魅力的\"]"
+    },
+    {
+      "id": 6168,
+      "therapist_id": 182,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": "18:30",
+      "end_time": "26:00",
+      "is_fully_booked": 0,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "三葉",
+      "age": 28,
+      "height_cm": 172,
+      "cup_size": "C",
+      "tags": "[\"女性的魅力♡\", \"視線♡奪われる\", \"20代オトナ女子\", \"異彩を放つ淑女\"]"
+    },
+    {
+      "id": 6169,
+      "therapist_id": 249,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": "19:00",
+      "end_time": "28:00",
+      "is_fully_booked": 0,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "春乃",
+      "age": 31,
+      "height_cm": 163,
+      "cup_size": "E",
+      "tags": "[\"３０代オトナ女子\", \"オ・ト・ナの魅力♡\", \"ほっと一息癒し系\", \"明るく気さくな女性\", \"事前予約必須\"]"
+    },
+    {
+      "id": 6170,
+      "therapist_id": 266,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": "21:00",
+      "end_time": "29:00",
+      "is_fully_booked": 0,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "椎名",
+      "age": 30,
+      "height_cm": 153,
+      "cup_size": "E",
+      "tags": "[\"NEW\", \"高揚感MAX\", \"癒しの女神\", \"彼女にしたい系\", \"男受けは必然的♡\"]"
+    },
+    {
+      "id": 6171,
+      "therapist_id": 231,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": "23:00",
+      "end_time": "26:00",
+      "is_fully_booked": 0,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "駒井",
+      "age": 30,
+      "height_cm": 152,
+      "cup_size": "E",
+      "tags": "[\"万感の包容力\", \"穏やかな雰囲気\", \"しっとり優しい系\", \"穏和に尽くす\", \"至福のひととき\"]"
+    },
+    {
+      "id": 6172,
+      "therapist_id": 96,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": "23:00",
+      "end_time": "29:00",
+      "is_fully_booked": 0,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "観月",
+      "age": 40,
+      "height_cm": 158,
+      "cup_size": "G",
+      "tags": "[\"４０代オトナ女子\", \"SでもありMでもあり\", \"きれいなG胸\", \"逸材襲来 ‼\", \"癖になる淑女感♡\"]"
+    },
+    {
+      "id": 6173,
+      "therapist_id": 18,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "高柳",
+      "age": 30,
+      "height_cm": 160,
+      "cup_size": "G",
+      "tags": "[\"３０代オトナ女子\", \"完！全！に虜に\", \"圧倒的リピート率\", \"ウルトラGカップ\", \"事前予約必須\"]"
+    },
+    {
+      "id": 6174,
+      "therapist_id": 111,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "岩崎",
+      "age": 30,
+      "height_cm": 156,
+      "cup_size": "E",
+      "tags": "[\"３０代オトナ女子\", \"イタズラ好き\", \"指名本数上位\", \"これぞ究極の癒し!!\", \"事前予約必須\"]"
+    },
+    {
+      "id": 6175,
+      "therapist_id": 110,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "佐伯",
+      "age": 33,
+      "height_cm": 153,
+      "cup_size": "G",
+      "tags": "[\"３０代オトナ女子\", \"殿方歓喜Gカップ美女\", \"上品な雰囲気\", \"これぞ究極の癒し!!\", \"事前予約必須\"]"
+    },
+    {
+      "id": 6176,
+      "therapist_id": 158,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "愛咲",
+      "age": 40,
+      "height_cm": 152,
+      "cup_size": "I",
+      "tags": "[\"高揚感MAX\", \"釘付け間違いナシ\", \"視線♡奪われる\", \"男受けは必然的♡\", \"事前予約必須\"]"
+    },
+    {
+      "id": 6177,
+      "therapist_id": 129,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "真琴",
+      "age": 35,
+      "height_cm": 160,
+      "cup_size": "E",
+      "tags": "[\"３０代オトナ女子\", \"真心たーっぷり\", \"均整取れた美しさ\", \"男のロマン♪\"]"
+    },
+    {
+      "id": 6178,
+      "therapist_id": 48,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "水原",
+      "age": 38,
+      "height_cm": 174,
+      "cup_size": "G",
+      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"美人魔術師\", \"華奢×爆乳\", \"事前予約必須\"]"
+    },
+    {
+      "id": 6179,
+      "therapist_id": 196,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "加賀美",
+      "age": 30,
+      "height_cm": 150,
+      "cup_size": "C",
+      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"癒しクイーン\"]"
+    },
+    {
+      "id": 6180,
+      "therapist_id": 174,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "藤原",
+      "age": 38,
+      "height_cm": 152,
+      "cup_size": "C",
+      "tags": "[\"３０代オトナ女子\", \"微笑みの天使\", \"ハマらず居られるか？！\", \"ヒートアップ熱々です\"]"
+    },
+    {
+      "id": 6181,
+      "therapist_id": 214,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "白石",
+      "age": 43,
+      "height_cm": 158,
+      "cup_size": "E",
+      "tags": "[\"４０代オトナ女子\", \"ホスピタリティ溢れてます\", \"反則級の愛くるしさ\", \"抑えられないこの昂ぶり\"]"
+    },
+    {
+      "id": 6182,
+      "therapist_id": 13,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "水無瀬",
+      "age": 40,
+      "height_cm": 151,
+      "cup_size": "D",
+      "tags": "[\"４０代オトナ女子\", \"和風の美しさ\", \"万感の包容力\", \"丁寧で接客レベチ\", \"事前予約必須\"]"
+    },
+    {
+      "id": 6183,
       "therapist_id": 17,
       "schedule_date": "2026-12-16",
       "location": "蕨ルーム",
       "start_time": null,
       "end_time": null,
       "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
+      "scraped_at": "2026-12-16 18:26:20",
       "therapist_name": "一ノ瀬",
       "age": 30,
       "height_cm": 159,
@@ -1378,34 +1374,19 @@
       "tags": "[\"３０代オトナ女子\", \"レジェンド級セラピスト\", \"業界殿堂入り\", \"五つ星★\", \"事前予約必須\"]"
     },
     {
-      "id": 6161,
-      "therapist_id": 268,
+      "id": 6184,
+      "therapist_id": 271,
       "schedule_date": "2026-12-16",
       "location": "赤羽ルーム",
       "start_time": null,
       "end_time": null,
       "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "三浦",
-      "age": 38,
-      "height_cm": 158,
-      "cup_size": "F",
-      "tags": "[\"NEW\", \"神様からの贈り物Ｆカップ\", \"吐息が伝わる距離感\", \"萌えあがるマブイ淑女\"]"
-    },
-    {
-      "id": 6162,
-      "therapist_id": 240,
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:08",
-      "therapist_name": "初音",
-      "age": 28,
-      "height_cm": 165,
-      "cup_size": "E",
-      "tags": "[\"豊満body\", \"彼女にしたい系\", \"濃密な２人だけの時間♡\", \"至福のひととき\"]"
+      "scraped_at": "2026-12-16 18:26:20",
+      "therapist_name": "柊",
+      "age": 30,
+      "height_cm": 157,
+      "cup_size": "G",
+      "tags": "[\"NEW\", \"３０代オトナ女子\", \"ふわふわ巨乳\", \"きれいなG胸\"]"
     }
   ],
   "daily_location_summary": [
@@ -1413,13 +1394,13 @@
       "schedule_date": "2026-12-16",
       "location": "蕨ルーム",
       "staff_count": 5,
-      "booked_count": 3
+      "booked_count": 4
     },
     {
       "schedule_date": "2026-12-16",
       "location": "赤羽ルーム",
-      "staff_count": 19,
-      "booked_count": 12
+      "staff_count": 17,
+      "booked_count": 8
     }
   ],
   "therapist_stats": [
@@ -1436,32 +1417,40 @@
       "name": "三葉",
       "tags": "[\"女性的魅力♡\", \"視線♡奪われる\", \"20代オトナ女子\", \"異彩を放つ淑女\"]",
       "shift_count": 20,
-      "avg_hours": 7.05,
+      "avg_hours": 7.17,
       "locations": "赤羽ルーム,蕨ルーム"
     },
     {
       "therapist_id": 5,
       "name": "梅澤",
       "tags": "[\"３０代オトナ女子\", \"業界殿堂入り\", \"乳神様が宿ってる\", \"高リピート率\"]",
-      "shift_count": 20,
-      "avg_hours": 6.85,
+      "shift_count": 19,
+      "avg_hours": 6.84,
       "locations": "蕨ルーム"
+    },
+    {
+      "therapist_id": 172,
+      "name": "川村",
+      "tags": "[\"３０代オトナ女子\", \"ギャップ施術に翻弄♡\", \"女性らしい曲線美\", \"萌えあがるマブイ淑女\"]",
+      "shift_count": 16,
+      "avg_hours": 7.37,
+      "locations": "蕨ルーム,赤羽ルーム"
+    },
+    {
+      "therapist_id": 131,
+      "name": "高宮",
+      "tags": "[\"４０代オトナ女子\", \"美しきビーナス\", \"女優フェイス\", \"心が満たされる\", \"事前予約必須\"]",
+      "shift_count": 16,
+      "avg_hours": 11.77,
+      "locations": "赤羽ルーム"
     },
     {
       "therapist_id": 4,
       "name": "高橋",
       "tags": "[\"３０代オトナ女子\", \"他店様人気セラピスト\", \"衝撃走る”Fカップ”\", \"攻めすぎ注意報発令\"]",
-      "shift_count": 17,
+      "shift_count": 16,
       "avg_hours": 6.11,
       "locations": "赤羽ルーム,蕨ルーム"
-    },
-    {
-      "therapist_id": 85,
-      "name": "夏川",
-      "tags": "[\"３０代オトナ女子\", \"飾らず気取らない\", \"芸術的なボディライン\", \"おもてなし力♡\"]",
-      "shift_count": 16,
-      "avg_hours": 7.58,
-      "locations": "蕨ルーム,赤羽ルーム"
     },
     {
       "therapist_id": 251,
@@ -1472,20 +1461,12 @@
       "locations": "赤羽ルーム,蕨ルーム"
     },
     {
-      "therapist_id": 172,
-      "name": "川村",
-      "tags": "[\"３０代オトナ女子\", \"ギャップ施術に翻弄♡\", \"女性らしい曲線美\", \"萌えあがるマブイ淑女\"]",
+      "therapist_id": 85,
+      "name": "夏川",
+      "tags": "[\"３０代オトナ女子\", \"飾らず気取らない\", \"芸術的なボディライン\", \"おもてなし力♡\"]",
       "shift_count": 15,
-      "avg_hours": 7.29,
+      "avg_hours": 7.58,
       "locations": "蕨ルーム,赤羽ルーム"
-    },
-    {
-      "therapist_id": 131,
-      "name": "高宮",
-      "tags": "[\"４０代オトナ女子\", \"美しきビーナス\", \"女優フェイス\", \"心が満たされる\", \"事前予約必須\"]",
-      "shift_count": 15,
-      "avg_hours": 11.42,
-      "locations": "赤羽ルーム"
     },
     {
       "therapist_id": 63,
@@ -1512,14 +1493,6 @@
       "locations": "赤羽ルーム"
     },
     {
-      "therapist_id": 192,
-      "name": "夢乃",
-      "tags": "[\"３０代オトナ女子\", \"凛とした美しさ\", \"魅力的な感性\", \"穏やかな雰囲気\"]",
-      "shift_count": 14,
-      "avg_hours": 8.35,
-      "locations": "赤羽ルーム,蕨ルーム"
-    },
-    {
       "therapist_id": 78,
       "name": "春名",
       "tags": "[\"３０代オトナ女子\", \"丁寧で接客レベチ\", \"ホスピタリティ溢れてます\", \"穏和に尽くす\"]",
@@ -1544,6 +1517,14 @@
       "locations": "蕨ルーム"
     },
     {
+      "therapist_id": 192,
+      "name": "夢乃",
+      "tags": "[\"３０代オトナ女子\", \"凛とした美しさ\", \"魅力的な感性\", \"穏やかな雰囲気\"]",
+      "shift_count": 13,
+      "avg_hours": 8.46,
+      "locations": "赤羽ルーム,蕨ルーム"
+    },
+    {
       "therapist_id": 185,
       "name": "白雪",
       "tags": "[\"３０代オトナ女子\", \"イタズラ好き\", \"オ・ト・ナの魅力♡\", \"オトコ心をlockON\", \"事前予約必須\"]",
@@ -1558,22 +1539,6 @@
       "shift_count": 13,
       "avg_hours": 5.75,
       "locations": "赤羽ルーム,蕨ルーム"
-    },
-    {
-      "therapist_id": 259,
-      "name": "氷川",
-      "tags": "[\"高揚感MAX\", \"”美形”セラピ\", \"控えめにいっても最高\"]",
-      "shift_count": 12,
-      "avg_hours": 10.33,
-      "locations": "蕨ルーム"
-    },
-    {
-      "therapist_id": 241,
-      "name": "樹里",
-      "tags": "[\"４０代オトナ女子\", \"屈指のない笑顔\", \"オ・ト・ナの魅力♡\", \"妖艶な四十路\", \"FカップはフルーティーのF\"]",
-      "shift_count": 12,
-      "avg_hours": 6.67,
-      "locations": "赤羽ルーム"
     },
     {
       "therapist_id": 159,
@@ -1592,11 +1557,19 @@
       "locations": "赤羽ルーム"
     },
     {
-      "therapist_id": 253,
-      "name": "大谷",
-      "tags": "[\"無邪気な笑顔と大人びた魅力\", \"華奢な美魔女\", \"癒し♡おっとり\", \"ドキドキが止まりません\"]",
+      "therapist_id": 259,
+      "name": "氷川",
+      "tags": "[\"高揚感MAX\", \"”美形”セラピ\", \"控えめにいっても最高\"]",
       "shift_count": 11,
-      "avg_hours": 6.67,
+      "avg_hours": 10.55,
+      "locations": "蕨ルーム"
+    },
+    {
+      "therapist_id": 241,
+      "name": "樹里",
+      "tags": "[\"４０代オトナ女子\", \"屈指のない笑顔\", \"オ・ト・ナの魅力♡\", \"妖艶な四十路\", \"FカップはフルーティーのF\"]",
+      "shift_count": 11,
+      "avg_hours": 6.82,
       "locations": "赤羽ルーム"
     },
     {
@@ -1624,11 +1597,11 @@
       "locations": "赤羽ルーム,蕨ルーム"
     },
     {
-      "therapist_id": 60,
-      "name": "花山",
-      "tags": "[\"３０代オトナ女子\", \"美脚♡美人\", \"人一倍強い癒し\", \"甘く攻める小悪魔な指先\"]",
-      "shift_count": 11,
-      "avg_hours": 5.0,
+      "therapist_id": 253,
+      "name": "大谷",
+      "tags": "[\"無邪気な笑顔と大人びた魅力\", \"華奢な美魔女\", \"癒し♡おっとり\", \"ドキドキが止まりません\"]",
+      "shift_count": 10,
+      "avg_hours": 6.63,
       "locations": "赤羽ルーム"
     },
     {
@@ -1640,28 +1613,12 @@
       "locations": "赤羽ルーム"
     },
     {
-      "therapist_id": 205,
-      "name": "西沢",
-      "tags": "[\"３０代オトナ女子\", \"優しい雰囲気\", \"愛嬌☆魅力的\", \"色気抜群\"]",
+      "therapist_id": 60,
+      "name": "花山",
+      "tags": "[\"３０代オトナ女子\", \"美脚♡美人\", \"人一倍強い癒し\", \"甘く攻める小悪魔な指先\"]",
       "shift_count": 10,
-      "avg_hours": 7.35,
+      "avg_hours": 5.0,
       "locations": "赤羽ルーム"
-    },
-    {
-      "therapist_id": 267,
-      "name": "田所",
-      "tags": "[\"穏やかな雰囲気\", \"釘付け間違いナシ\", \"控えめにいっても最高\", \"驚異のHカップ\"]",
-      "shift_count": 9,
-      "avg_hours": 7.17,
-      "locations": "赤羽ルーム,蕨ルーム"
-    },
-    {
-      "therapist_id": 263,
-      "name": "神木",
-      "tags": "[\"NEW\", \"３０代オトナ女子\", \"飾らず気取らない\", \"伝説の幕開け\", \"事前予約必須\"]",
-      "shift_count": 9,
-      "avg_hours": 6.0,
-      "locations": "赤羽ルーム,蕨ルーム"
     },
     {
       "therapist_id": 223,
@@ -1669,6 +1626,14 @@
       "tags": "[\"３０代オトナ女子\", \"上品な雰囲気\", \"彼女にしたい系\", \"清楚な雰囲気\"]",
       "shift_count": 9,
       "avg_hours": 5.78,
+      "locations": "赤羽ルーム"
+    },
+    {
+      "therapist_id": 205,
+      "name": "西沢",
+      "tags": "[\"３０代オトナ女子\", \"優しい雰囲気\", \"愛嬌☆魅力的\", \"色気抜群\"]",
+      "shift_count": 9,
+      "avg_hours": 7.39,
       "locations": "赤羽ルーム"
     },
     {
@@ -1696,11 +1661,19 @@
       "locations": "蕨ルーム"
     },
     {
-      "therapist_id": 240,
-      "name": "初音",
-      "tags": "[\"豊満body\", \"彼女にしたい系\", \"濃密な２人だけの時間♡\", \"至福のひととき\"]",
+      "therapist_id": 267,
+      "name": "田所",
+      "tags": "[\"穏やかな雰囲気\", \"釘付け間違いナシ\", \"控えめにいっても最高\", \"驚異のHカップ\"]",
       "shift_count": 8,
-      "avg_hours": 5.33,
+      "avg_hours": 7.17,
+      "locations": "赤羽ルーム,蕨ルーム"
+    },
+    {
+      "therapist_id": 263,
+      "name": "神木",
+      "tags": "[\"NEW\", \"３０代オトナ女子\", \"飾らず気取らない\", \"伝説の幕開け\", \"事前予約必須\"]",
+      "shift_count": 8,
+      "avg_hours": 6.0,
       "locations": "赤羽ルーム,蕨ルーム"
     },
     {
@@ -1720,6 +1693,14 @@
       "locations": "赤羽ルーム"
     },
     {
+      "therapist_id": 196,
+      "name": "加賀美",
+      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"癒しクイーン\"]",
+      "shift_count": 8,
+      "avg_hours": 7.4,
+      "locations": "赤羽ルーム,蕨ルーム"
+    },
+    {
       "therapist_id": 193,
       "name": "冬月",
       "tags": "[\"４０代オトナ女子\", \"ホスピタリティー抜群\", \"お色気モンスター\"]",
@@ -1728,27 +1709,35 @@
       "locations": "赤羽ルーム,蕨ルーム"
     },
     {
+      "therapist_id": 158,
+      "name": "愛咲",
+      "tags": "[\"高揚感MAX\", \"釘付け間違いナシ\", \"視線♡奪われる\", \"男受けは必然的♡\", \"事前予約必須\"]",
+      "shift_count": 8,
+      "avg_hours": null,
+      "locations": "赤羽ルーム,蕨ルーム"
+    },
+    {
       "therapist_id": 141,
       "name": "綾野",
       "tags": "[\"３０代オトナ女子\", \"見惚れる美貌\", \"正統派美人\", \"美しきボディライン♡\"]",
       "shift_count": 8,
-      "avg_hours": 7.5,
+      "avg_hours": 7.0,
       "locations": "赤羽ルーム"
     },
     {
-      "therapist_id": 196,
-      "name": "加賀美",
-      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"癒しクイーン\"]",
+      "therapist_id": 240,
+      "name": "初音",
+      "tags": "[\"豊満body\", \"彼女にしたい系\", \"濃密な２人だけの時間♡\", \"至福のひととき\"]",
       "shift_count": 7,
-      "avg_hours": 7.4,
+      "avg_hours": 5.33,
       "locations": "赤羽ルーム,蕨ルーム"
     },
     {
-      "therapist_id": 158,
-      "name": "愛咲",
-      "tags": "[\"高揚感MAX\", \"釘付け間違いナシ\", \"視線♡奪われる\", \"男受けは必然的♡\", \"事前予約必須\"]",
+      "therapist_id": 214,
+      "name": "白石",
+      "tags": "[\"４０代オトナ女子\", \"ホスピタリティ溢れてます\", \"反則級の愛くるしさ\", \"抑えられないこの昂ぶり\"]",
       "shift_count": 7,
-      "avg_hours": null,
+      "avg_hours": 6.5,
       "locations": "赤羽ルーム,蕨ルーム"
     },
     {
@@ -1760,28 +1749,20 @@
       "locations": "赤羽ルーム"
     },
     {
-      "therapist_id": 268,
-      "name": "三浦",
-      "tags": "[\"NEW\", \"神様からの贈り物Ｆカップ\", \"吐息が伝わる距離感\", \"萌えあがるマブイ淑女\"]",
-      "shift_count": 6,
-      "avg_hours": 6.17,
-      "locations": "赤羽ルーム"
-    },
-    {
-      "therapist_id": 214,
-      "name": "白石",
-      "tags": "[\"４０代オトナ女子\", \"ホスピタリティ溢れてます\", \"反則級の愛くるしさ\", \"抑えられないこの昂ぶり\"]",
-      "shift_count": 6,
-      "avg_hours": 6.5,
-      "locations": "赤羽ルーム,蕨ルーム"
-    },
-    {
       "therapist_id": 199,
       "name": "七里",
       "tags": "[\"屈指のない笑顔\", \"魅力的な感性\", \"慈愛に満ちた笑顔\", \"20代オトナ女子\"]",
       "shift_count": 6,
       "avg_hours": 7.75,
       "locations": "赤羽ルーム,蕨ルーム"
+    },
+    {
+      "therapist_id": 169,
+      "name": "五野上",
+      "tags": "[\"３０代オトナ女子\", \"美オーラ♡\", \"濃密な２人だけの時間♡\", \"甘く攻める小悪魔な指先\", \"麗らかで美艶\"]",
+      "shift_count": 6,
+      "avg_hours": 8.75,
+      "locations": "赤羽ルーム"
     },
     {
       "therapist_id": 167,
@@ -1800,6 +1781,14 @@
       "locations": "蕨ルーム"
     },
     {
+      "therapist_id": 268,
+      "name": "三浦",
+      "tags": "[\"NEW\", \"神様からの贈り物Ｆカップ\", \"吐息が伝わる距離感\", \"萌えあがるマブイ淑女\"]",
+      "shift_count": 5,
+      "avg_hours": 6.17,
+      "locations": "赤羽ルーム"
+    },
+    {
       "therapist_id": 245,
       "name": "悠華",
       "tags": "[\"無邪気な笑顔と大人びた魅力\", \"屈指のない笑顔\", \"優しさ満点◎\", \"飾らず気取らない\"]",
@@ -1816,14 +1805,6 @@
       "locations": "赤羽ルーム"
     },
     {
-      "therapist_id": 169,
-      "name": "五野上",
-      "tags": "[\"３０代オトナ女子\", \"美オーラ♡\", \"濃密な２人だけの時間♡\", \"甘く攻める小悪魔な指先\", \"麗らかで美艶\"]",
-      "shift_count": 5,
-      "avg_hours": 8.67,
-      "locations": "赤羽ルーム"
-    },
-    {
       "therapist_id": 147,
       "name": "一杉",
       "tags": "[\"ドキドキ感！満載\", \"ホスピタリティー抜群\", \"ほっと一息癒し系\", \"唯一無二の美しさ\"]",
@@ -1832,12 +1813,28 @@
       "locations": "赤羽ルーム"
     },
     {
+      "therapist_id": 96,
+      "name": "観月",
+      "tags": "[\"４０代オトナ女子\", \"SでもありMでもあり\", \"きれいなG胸\", \"逸材襲来 ‼\", \"癖になる淑女感♡\"]",
+      "shift_count": 5,
+      "avg_hours": 6.4,
+      "locations": "赤羽ルーム,蕨ルーム"
+    },
+    {
       "therapist_id": 29,
       "name": "桜",
       "tags": "[\"４０代オトナ女子\", \"豊満body\", \"病みつきになります！\", \"包み込む優しさ\"]",
       "shift_count": 5,
       "avg_hours": 7.0,
       "locations": "蕨ルーム"
+    },
+    {
+      "therapist_id": 266,
+      "name": "椎名",
+      "tags": "[\"NEW\", \"高揚感MAX\", \"癒しの女神\", \"彼女にしたい系\", \"男受けは必然的♡\"]",
+      "shift_count": 4,
+      "avg_hours": 8.0,
+      "locations": "赤羽ルーム"
     },
     {
       "therapist_id": 255,
@@ -1856,19 +1853,11 @@
       "locations": "赤羽ルーム"
     },
     {
-      "therapist_id": 96,
-      "name": "観月",
-      "tags": "[\"４０代オトナ女子\", \"SでもありMでもあり\", \"きれいなG胸\", \"逸材襲来 ‼\", \"癖になる淑女感♡\"]",
+      "therapist_id": 174,
+      "name": "藤原",
+      "tags": "[\"３０代オトナ女子\", \"微笑みの天使\", \"ハマらず居られるか？！\", \"ヒートアップ熱々です\"]",
       "shift_count": 4,
-      "avg_hours": 6.5,
-      "locations": "赤羽ルーム,蕨ルーム"
-    },
-    {
-      "therapist_id": 266,
-      "name": "椎名",
-      "tags": "[\"NEW\", \"高揚感MAX\", \"癒しの女神\", \"彼女にしたい系\", \"男受けは必然的♡\"]",
-      "shift_count": 3,
-      "avg_hours": 8.0,
+      "avg_hours": 10.0,
       "locations": "赤羽ルーム"
     },
     {
@@ -1893,14 +1882,6 @@
       "tags": "[\"３０代オトナ女子\", \"優しさ満点◎\", \"美BODY\", \"包み込む優しさ\", \"女性らしい曲線美\"]",
       "shift_count": 3,
       "avg_hours": 7.0,
-      "locations": "赤羽ルーム"
-    },
-    {
-      "therapist_id": 174,
-      "name": "藤原",
-      "tags": "[\"３０代オトナ女子\", \"微笑みの天使\", \"ハマらず居られるか？！\", \"ヒートアップ熱々です\"]",
-      "shift_count": 3,
-      "avg_hours": 10.0,
       "locations": "赤羽ルーム"
     },
     {
@@ -1968,27 +1949,35 @@
       "locations": "赤羽ルーム"
     },
     {
+      "therapist_id": 13,
+      "name": "水無瀬",
+      "tags": "[\"４０代オトナ女子\", \"和風の美しさ\", \"万感の包容力\", \"丁寧で接客レベチ\", \"事前予約必須\"]",
+      "shift_count": 2,
+      "avg_hours": 6.5,
+      "locations": "赤羽ルーム,蕨ルーム"
+    },
+    {
+      "therapist_id": 271,
+      "name": "柊",
+      "tags": "[\"NEW\", \"３０代オトナ女子\", \"ふわふわ巨乳\", \"きれいなG胸\"]",
+      "shift_count": 1,
+      "avg_hours": null,
+      "locations": "赤羽ルーム"
+    },
+    {
       "therapist_id": 150,
       "name": "琴音",
       "tags": "[\"３０代オトナ女子\", \"Cuteな実力者\", \"吐息が伝わる距離感\", \"記憶に残るおもてなし\"]",
       "shift_count": 1,
       "avg_hours": null,
       "locations": "赤羽ルーム"
-    },
-    {
-      "therapist_id": 13,
-      "name": "水無瀬",
-      "tags": "[\"４０代オトナ女子\", \"和風の美しさ\", \"万感の包容力\", \"丁寧で接客レベチ\", \"事前予約必須\"]",
-      "shift_count": 1,
-      "avg_hours": 6.5,
-      "locations": "赤羽ルーム"
     }
   ],
   "shift_coverage": [
     {
       "schedule_date": "2026-12-16",
-      "day_count": 1,
-      "night_count": 23
+      "day_count": 4,
+      "night_count": 18
     }
   ],
   "today_snapshots": [
@@ -2255,9 +2244,663 @@
       "start_time": null,
       "end_time": null,
       "therapist_name": "高橋"
+    },
+    {
+      "id": 49968,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 17,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "available",
+      "start_time": "17:00",
+      "end_time": "23:00",
+      "therapist_name": "一ノ瀬"
+    },
+    {
+      "id": 49991,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 268,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "三浦"
+    },
+    {
+      "id": 49971,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 182,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "available",
+      "start_time": "18:30",
+      "end_time": "26:00",
+      "therapist_name": "三葉"
+    },
+    {
+      "id": 49965,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 169,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "11:00",
+      "end_time": "20:00",
+      "therapist_name": "五野上"
+    },
+    {
+      "id": 49979,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 110,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "佐伯"
+    },
+    {
+      "id": 49993,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 240,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "初音"
+    },
+    {
+      "id": 49964,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 196,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "11:00",
+      "end_time": "18:00",
+      "therapist_name": "加賀美"
+    },
+    {
+      "id": 49995,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 85,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "夏川"
+    },
+    {
+      "id": 49985,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 192,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": "22:00",
+      "end_time": "29:00",
+      "therapist_name": "夢乃"
+    },
+    {
+      "id": 49997,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 253,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": "16:00",
+      "end_time": "23:00",
+      "therapist_name": "大谷"
+    },
+    {
+      "id": 49978,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 111,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "岩崎"
+    },
+    {
+      "id": 49967,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 172,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "15:30",
+      "end_time": "24:00",
+      "therapist_name": "川村"
+    },
+    {
+      "id": 49980,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 158,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "愛咲"
+    },
+    {
+      "id": 49970,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 159,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "18:00",
+      "end_time": "28:00",
+      "therapist_name": "日比野"
+    },
+    {
+      "id": 49973,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 249,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "19:00",
+      "end_time": "28:00",
+      "therapist_name": "春乃"
+    },
+    {
+      "id": 49972,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 271,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "therapist_name": "柊"
+    },
+    {
+      "id": 49988,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 5,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "shift_ended",
+      "start_time": "19:00",
+      "end_time": "26:00",
+      "therapist_name": "梅澤"
+    },
+    {
+      "id": 49974,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 266,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "21:00",
+      "end_time": "29:00",
+      "therapist_name": "椎名"
+    },
+    {
+      "id": 49994,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 241,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": "23:00",
+      "end_time": "28:00",
+      "therapist_name": "樹里"
+    },
+    {
+      "id": 49982,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 48,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "水原"
+    },
+    {
+      "id": 49984,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 13,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "水無瀬"
+    },
+    {
+      "id": 49986,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 259,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "shift_ended",
+      "start_time": "21:00",
+      "end_time": "29:00",
+      "therapist_name": "氷川"
+    },
+    {
+      "id": 49990,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 267,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "田所"
+    },
+    {
+      "id": 49966,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 214,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "12:00",
+      "end_time": "18:00",
+      "therapist_name": "白石"
+    },
+    {
+      "id": 49981,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 129,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "真琴"
+    },
+    {
+      "id": 49989,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 263,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "神木"
+    },
+    {
+      "id": 49969,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 141,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "17:30",
+      "end_time": "22:30",
+      "therapist_name": "綾野"
+    },
+    {
+      "id": 49996,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 60,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "花山"
+    },
+    {
+      "id": 49983,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 174,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "藤原"
+    },
+    {
+      "id": 49992,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 205,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": "19:00",
+      "end_time": "26:00",
+      "therapist_name": "西沢"
+    },
+    {
+      "id": 49976,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 96,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "23:00",
+      "end_time": "29:00",
+      "therapist_name": "観月"
+    },
+    {
+      "id": 49975,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 231,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "23:00",
+      "end_time": "26:00",
+      "therapist_name": "駒井"
+    },
+    {
+      "id": 49963,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 131,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "11:00",
+      "end_time": "27:00",
+      "therapist_name": "高宮"
+    },
+    {
+      "id": 49977,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 18,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "高柳"
+    },
+    {
+      "id": 49987,
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 4,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "shift_ended",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "高橋"
+    },
+    {
+      "id": 50018,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 17,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "一ノ瀬"
+    },
+    {
+      "id": 50003,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 182,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "available",
+      "start_time": "18:30",
+      "end_time": "26:00",
+      "therapist_name": "三葉"
+    },
+    {
+      "id": 49999,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 169,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "11:00",
+      "end_time": "20:00",
+      "therapist_name": "五野上"
+    },
+    {
+      "id": 50010,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 110,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "佐伯"
+    },
+    {
+      "id": 50014,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 196,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "加賀美"
+    },
+    {
+      "id": 50009,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 111,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "岩崎"
+    },
+    {
+      "id": 50000,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 172,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "15:30",
+      "end_time": "24:00",
+      "therapist_name": "川村"
+    },
+    {
+      "id": 50011,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 158,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "愛咲"
+    },
+    {
+      "id": 50002,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 159,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "18:00",
+      "end_time": "28:00",
+      "therapist_name": "日比野"
+    },
+    {
+      "id": 50004,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 249,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "19:00",
+      "end_time": "28:00",
+      "therapist_name": "春乃"
+    },
+    {
+      "id": 50019,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 271,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "柊"
+    },
+    {
+      "id": 50005,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 266,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "21:00",
+      "end_time": "29:00",
+      "therapist_name": "椎名"
+    },
+    {
+      "id": 50013,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 48,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "水原"
+    },
+    {
+      "id": 50017,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 13,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "水無瀬"
+    },
+    {
+      "id": 50016,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 214,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "白石"
+    },
+    {
+      "id": 50012,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 129,
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "真琴"
+    },
+    {
+      "id": 50001,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 141,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "17:30",
+      "end_time": "22:30",
+      "therapist_name": "綾野"
+    },
+    {
+      "id": 50015,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 174,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "藤原"
+    },
+    {
+      "id": 50007,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 96,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "23:00",
+      "end_time": "29:00",
+      "therapist_name": "観月"
+    },
+    {
+      "id": 50006,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 231,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "23:00",
+      "end_time": "26:00",
+      "therapist_name": "駒井"
+    },
+    {
+      "id": 49998,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 131,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "available",
+      "start_time": "11:00",
+      "end_time": "27:00",
+      "therapist_name": "高宮"
+    },
+    {
+      "id": 50008,
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 18,
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "status": "fully_booked",
+      "start_time": null,
+      "end_time": null,
+      "therapist_name": "高柳"
     }
   ],
   "scrape_logs": [
+    {
+      "id": 2891,
+      "run_at": "2026-12-16 18:28:23",
+      "task_type": "daily_monitor",
+      "target_date": "2026-12-16",
+      "records_found": 22,
+      "success": 1,
+      "error_message": null
+    },
+    {
+      "id": 2890,
+      "run_at": "2026-12-16 18:26:20",
+      "task_type": "weekly",
+      "target_date": "2026-12-16",
+      "records_found": 22,
+      "success": 1,
+      "error_message": null
+    },
+    {
+      "id": 2889,
+      "run_at": "2026-12-16 15:03:07",
+      "task_type": "daily_monitor",
+      "target_date": "2026-12-16",
+      "records_found": 22,
+      "success": 1,
+      "error_message": null
+    },
     {
       "id": 2888,
       "run_at": "2026-12-16 00:17:58",
@@ -2410,36 +3053,189 @@
       "records_found": 26,
       "success": 1,
       "error_message": null
-    },
-    {
-      "id": 2871,
-      "run_at": "2026-12-11 03:48:54",
-      "task_type": "daily_monitor",
-      "target_date": "2026-12-11",
-      "records_found": 21,
-      "success": 1,
-      "error_message": null
-    },
-    {
-      "id": 2870,
-      "run_at": "2026-12-10 18:14:20",
-      "task_type": "daily_monitor",
-      "target_date": "2026-12-10",
-      "records_found": 21,
-      "success": 1,
-      "error_message": null
-    },
-    {
-      "id": 2869,
-      "run_at": "2026-12-10 18:12:29",
-      "task_type": "weekly",
-      "target_date": "2026-12-10",
-      "records_found": 21,
-      "success": 1,
-      "error_message": null
     }
   ],
   "booking_events": [
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 271,
+      "therapist_name": "柊",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 17,
+      "therapist_name": "一ノ瀬",
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 13,
+      "therapist_name": "水無瀬",
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 214,
+      "therapist_name": "白石",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 174,
+      "therapist_name": "藤原",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 196,
+      "therapist_name": "加賀美",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 48,
+      "therapist_name": "水原",
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 129,
+      "therapist_name": "真琴",
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 158,
+      "therapist_name": "愛咲",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 110,
+      "therapist_name": "佐伯",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 111,
+      "therapist_name": "岩崎",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 18:28:23",
+      "therapist_id": 18,
+      "therapist_name": "高柳",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 13,
+      "therapist_name": "水無瀬",
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 174,
+      "therapist_name": "藤原",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 48,
+      "therapist_name": "水原",
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 129,
+      "therapist_name": "真琴",
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 158,
+      "therapist_name": "愛咲",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 110,
+      "therapist_name": "佐伯",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 111,
+      "therapist_name": "岩崎",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
+    {
+      "checked_at": "2026-12-16 15:03:07",
+      "therapist_id": 18,
+      "therapist_name": "高柳",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null
+    },
     {
       "checked_at": "2026-12-16 00:17:58",
       "therapist_id": 240,
@@ -3159,186 +3955,6 @@
       "location": "赤羽ルーム",
       "start_time": null,
       "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 205,
-      "therapist_name": "西沢",
-      "schedule_date": "2026-12-13",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 81,
-      "therapist_name": "新川",
-      "schedule_date": "2026-12-13",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 214,
-      "therapist_name": "白石",
-      "schedule_date": "2026-12-13",
-      "location": "蕨ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 29,
-      "therapist_name": "桜",
-      "schedule_date": "2026-12-13",
-      "location": "蕨ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 85,
-      "therapist_name": "夏川",
-      "schedule_date": "2026-12-13",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 268,
-      "therapist_name": "三浦",
-      "schedule_date": "2026-12-13",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 131,
-      "therapist_name": "高宮",
-      "schedule_date": "2026-12-13",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 141,
-      "therapist_name": "綾野",
-      "schedule_date": "2026-12-13",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 255,
-      "therapist_name": "長浜",
-      "schedule_date": "2026-12-13",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 254,
-      "therapist_name": "小春",
-      "schedule_date": "2026-12-13",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 249,
-      "therapist_name": "春乃",
-      "schedule_date": "2026-12-13",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 63,
-      "therapist_name": "愛沢",
-      "schedule_date": "2026-12-13",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-13 03:46:11",
-      "therapist_id": 129,
-      "therapist_name": "真琴",
-      "schedule_date": "2026-12-13",
-      "location": "蕨ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-12 19:55:27",
-      "therapist_id": 214,
-      "therapist_name": "白石",
-      "schedule_date": "2026-12-12",
-      "location": "蕨ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-12 19:55:27",
-      "therapist_id": 29,
-      "therapist_name": "桜",
-      "schedule_date": "2026-12-12",
-      "location": "蕨ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-12 19:55:27",
-      "therapist_id": 85,
-      "therapist_name": "夏川",
-      "schedule_date": "2026-12-12",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-12 19:55:27",
-      "therapist_id": 268,
-      "therapist_name": "三浦",
-      "schedule_date": "2026-12-12",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-12 19:55:27",
-      "therapist_id": 141,
-      "therapist_name": "綾野",
-      "schedule_date": "2026-12-12",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-12 19:55:27",
-      "therapist_id": 255,
-      "therapist_name": "長浜",
-      "schedule_date": "2026-12-12",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
-    },
-    {
-      "checked_at": "2026-12-12 19:55:27",
-      "therapist_id": 254,
-      "therapist_name": "小春",
-      "schedule_date": "2026-12-12",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null
     }
   ],
   "popularity_ranking": [
@@ -3565,6 +4181,12 @@
       "avg_hours_to_book": 3.38
     },
     {
+      "therapist_id": 271,
+      "name": "柊",
+      "booked_days": 1,
+      "avg_hours_to_book": 3.42
+    },
+    {
       "therapist_id": 78,
       "name": "春名",
       "booked_days": 29,
@@ -3645,8 +4267,8 @@
     {
       "therapist_id": 214,
       "name": "白石",
-      "booked_days": 32,
-      "avg_hours_to_book": 3.87
+      "booked_days": 33,
+      "avg_hours_to_book": 3.85
     },
     {
       "therapist_id": 4,
@@ -3675,8 +4297,8 @@
     {
       "therapist_id": 196,
       "name": "加賀美",
-      "booked_days": 30,
-      "avg_hours_to_book": 4.14
+      "booked_days": 31,
+      "avg_hours_to_book": 4.11
     },
     {
       "therapist_id": 211,
@@ -3874,10 +4496,10 @@
       "therapist_id": 48,
       "schedule_date": "2026-12-16",
       "location": "蕨ルーム",
-      "start_time": "10:30",
-      "end_time": "16:30",
-      "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:11",
+      "start_time": null,
+      "end_time": null,
+      "is_fully_booked": 1,
+      "scraped_at": "2026-12-16 18:26:24",
       "therapist_name": "水原"
     },
     {
@@ -3887,7 +4509,7 @@
       "start_time": null,
       "end_time": null,
       "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:11",
+      "scraped_at": "2026-12-16 18:26:24",
       "therapist_name": "佐伯"
     },
     {
@@ -3897,7 +4519,7 @@
       "start_time": "10:30",
       "end_time": "16:30",
       "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:11",
+      "scraped_at": "2026-12-16 18:26:24",
       "therapist_name": "水原"
     },
     {
@@ -3907,7 +4529,7 @@
       "start_time": null,
       "end_time": null,
       "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:11",
+      "scraped_at": "2026-12-16 18:26:24",
       "therapist_name": "三上"
     },
     {
@@ -3917,7 +4539,7 @@
       "start_time": null,
       "end_time": null,
       "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:11",
+      "scraped_at": "2026-12-16 18:26:24",
       "therapist_name": "佐伯"
     },
     {
@@ -3927,7 +4549,7 @@
       "start_time": null,
       "end_time": null,
       "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:11",
+      "scraped_at": "2026-12-16 18:26:24",
       "therapist_name": "水原"
     },
     {
@@ -3937,7 +4559,7 @@
       "start_time": null,
       "end_time": null,
       "is_fully_booked": 1,
-      "scraped_at": "2026-12-16 00:16:11",
+      "scraped_at": "2026-12-16 18:26:24",
       "therapist_name": "佐伯"
     },
     {
@@ -3947,7 +4569,7 @@
       "start_time": "11:00",
       "end_time": "17:00",
       "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:11",
+      "scraped_at": "2026-12-16 18:26:24",
       "therapist_name": "三上"
     },
     {
@@ -3957,7 +4579,7 @@
       "start_time": "11:00",
       "end_time": "17:00",
       "is_fully_booked": 0,
-      "scraped_at": "2026-12-16 00:16:11",
+      "scraped_at": "2026-12-16 18:26:24",
       "therapist_name": "三上"
     }
   ],
@@ -5513,6 +6135,50 @@
         "start_time": null,
         "end_time": null,
         "therapist_name": "佐伯"
+      },
+      {
+        "id": 49982,
+        "checked_at": "2026-12-16 15:03:07",
+        "therapist_id": 48,
+        "schedule_date": "2026-12-16",
+        "location": "蕨ルーム",
+        "status": "fully_booked",
+        "start_time": null,
+        "end_time": null,
+        "therapist_name": "水原"
+      },
+      {
+        "id": 49979,
+        "checked_at": "2026-12-16 15:03:07",
+        "therapist_id": 110,
+        "schedule_date": "2026-12-16",
+        "location": "赤羽ルーム",
+        "status": "fully_booked",
+        "start_time": null,
+        "end_time": null,
+        "therapist_name": "佐伯"
+      },
+      {
+        "id": 50013,
+        "checked_at": "2026-12-16 18:28:23",
+        "therapist_id": 48,
+        "schedule_date": "2026-12-16",
+        "location": "蕨ルーム",
+        "status": "fully_booked",
+        "start_time": null,
+        "end_time": null,
+        "therapist_name": "水原"
+      },
+      {
+        "id": 50010,
+        "checked_at": "2026-12-16 18:28:23",
+        "therapist_id": 110,
+        "schedule_date": "2026-12-16",
+        "location": "赤羽ルーム",
+        "status": "fully_booked",
+        "start_time": null,
+        "end_time": null,
+        "therapist_name": "佐伯"
       }
     ],
     "stats": [
@@ -5571,6 +6237,15 @@
       "therapist_id": 4,
       "therapist_name": "高橋",
       "tags": "[\"３０代オトナ女子\", \"他店様人気セラピスト\", \"衝撃走る”Fカップ”\", \"攻めすぎ注意報発令\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 4,
+      "therapist_name": "高橋",
+      "tags": "[\"３０代オトナ女子\", \"他店様人気セラピスト\", \"衝撃走る”Fカップ”\", \"攻めすぎ注意報発令\"]",
       "hour_utc": 18,
       "total_checks": 2,
       "booked_checks": 2,
@@ -5638,6 +6313,15 @@
       "total_checks": 1,
       "booked_checks": 0,
       "hour_jst": 23
+    },
+    {
+      "therapist_id": 5,
+      "therapist_name": "梅澤",
+      "tags": "[\"３０代オトナ女子\", \"業界殿堂入り\", \"乳神様が宿ってる\", \"高リピート率\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
     },
     {
       "therapist_id": 5,
@@ -5721,6 +6405,24 @@
       "hour_jst": 6
     },
     {
+      "therapist_id": 13,
+      "therapist_name": "水無瀬",
+      "tags": "[\"４０代オトナ女子\", \"和風の美しさ\", \"万感の包容力\", \"丁寧で接客レベチ\", \"事前予約必須\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 1,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 13,
+      "therapist_name": "水無瀬",
+      "tags": "[\"４０代オトナ女子\", \"和風の美しさ\", \"万感の包容力\", \"丁寧で接客レベチ\", \"事前予約必須\"]",
+      "hour_utc": 18,
+      "total_checks": 1,
+      "booked_checks": 1,
+      "hour_jst": 27
+    },
+    {
       "therapist_id": 17,
       "therapist_name": "一ノ瀬",
       "tags": "[\"３０代オトナ女子\", \"レジェンド級セラピスト\", \"業界殿堂入り\", \"五つ星★\", \"事前予約必須\"]",
@@ -5746,6 +6448,24 @@
       "total_checks": 1,
       "booked_checks": 0,
       "hour_jst": 23
+    },
+    {
+      "therapist_id": 17,
+      "therapist_name": "一ノ瀬",
+      "tags": "[\"３０代オトナ女子\", \"レジェンド級セラピスト\", \"業界殿堂入り\", \"五つ星★\", \"事前予約必須\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 17,
+      "therapist_name": "一ノ瀬",
+      "tags": "[\"３０代オトナ女子\", \"レジェンド級セラピスト\", \"業界殿堂入り\", \"五つ星★\", \"事前予約必須\"]",
+      "hour_utc": 18,
+      "total_checks": 1,
+      "booked_checks": 1,
+      "hour_jst": 27
     },
     {
       "therapist_id": 17,
@@ -5805,9 +6525,18 @@
       "therapist_id": 18,
       "therapist_name": "高柳",
       "tags": "[\"３０代オトナ女子\", \"完！全！に虜に\", \"圧倒的リピート率\", \"ウルトラGカップ\", \"事前予約必須\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 1,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 18,
+      "therapist_name": "高柳",
+      "tags": "[\"３０代オトナ女子\", \"完！全！に虜に\", \"圧倒的リピート率\", \"ウルトラGカップ\", \"事前予約必須\"]",
       "hour_utc": 18,
-      "total_checks": 2,
-      "booked_checks": 2,
+      "total_checks": 3,
+      "booked_checks": 3,
       "hour_jst": 27
     },
     {
@@ -5913,9 +6642,18 @@
       "therapist_id": 48,
       "therapist_name": "水原",
       "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"美人魔術師\", \"華奢×爆乳\", \"事前予約必須\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 1,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 48,
+      "therapist_name": "水原",
+      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"美人魔術師\", \"華奢×爆乳\", \"事前予約必須\"]",
       "hour_utc": 18,
-      "total_checks": 2,
-      "booked_checks": 2,
+      "total_checks": 3,
+      "booked_checks": 3,
       "hour_jst": 27
     },
     {
@@ -5944,6 +6682,15 @@
       "total_checks": 1,
       "booked_checks": 1,
       "hour_jst": 9
+    },
+    {
+      "therapist_id": 60,
+      "therapist_name": "花山",
+      "tags": "[\"３０代オトナ女子\", \"美脚♡美人\", \"人一倍強い癒し\", \"甘く攻める小悪魔な指先\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
     },
     {
       "therapist_id": 60,
@@ -6205,6 +6952,15 @@
       "total_checks": 1,
       "booked_checks": 0,
       "hour_jst": 23
+    },
+    {
+      "therapist_id": 85,
+      "therapist_name": "夏川",
+      "tags": "[\"３０代オトナ女子\", \"飾らず気取らない\", \"芸術的なボディライン\", \"おもてなし力♡\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
     },
     {
       "therapist_id": 85,
@@ -6261,6 +7017,24 @@
       "hour_jst": 28
     },
     {
+      "therapist_id": 96,
+      "therapist_name": "観月",
+      "tags": "[\"４０代オトナ女子\", \"SでもありMでもあり\", \"きれいなG胸\", \"逸材襲来 ‼\", \"癖になる淑女感♡\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 96,
+      "therapist_name": "観月",
+      "tags": "[\"４０代オトナ女子\", \"SでもありMでもあり\", \"きれいなG胸\", \"逸材襲来 ‼\", \"癖になる淑女感♡\"]",
+      "hour_utc": 18,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 27
+    },
+    {
       "therapist_id": 99,
       "therapist_name": "深田",
       "tags": "[\"甘ーく可愛い\", \"20代オトナ女子\", \"五つ星★\", \"癒されたくてミッドナイト\", \"事前予約必須\"]",
@@ -6399,9 +7173,18 @@
       "therapist_id": 110,
       "therapist_name": "佐伯",
       "tags": "[\"３０代オトナ女子\", \"殿方歓喜Gカップ美女\", \"上品な雰囲気\", \"これぞ究極の癒し!!\", \"事前予約必須\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 1,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 110,
+      "therapist_name": "佐伯",
+      "tags": "[\"３０代オトナ女子\", \"殿方歓喜Gカップ美女\", \"上品な雰囲気\", \"これぞ究極の癒し!!\", \"事前予約必須\"]",
       "hour_utc": 18,
-      "total_checks": 2,
-      "booked_checks": 2,
+      "total_checks": 3,
+      "booked_checks": 3,
       "hour_jst": 27
     },
     {
@@ -6453,9 +7236,18 @@
       "therapist_id": 111,
       "therapist_name": "岩崎",
       "tags": "[\"３０代オトナ女子\", \"イタズラ好き\", \"指名本数上位\", \"これぞ究極の癒し!!\", \"事前予約必須\"]",
-      "hour_utc": 18,
+      "hour_utc": 15,
       "total_checks": 1,
       "booked_checks": 1,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 111,
+      "therapist_name": "岩崎",
+      "tags": "[\"３０代オトナ女子\", \"イタズラ好き\", \"指名本数上位\", \"これぞ究極の癒し!!\", \"事前予約必須\"]",
+      "hour_utc": 18,
+      "total_checks": 2,
+      "booked_checks": 2,
       "hour_jst": 27
     },
     {
@@ -6525,6 +7317,15 @@
       "therapist_id": 129,
       "therapist_name": "真琴",
       "tags": "[\"３０代オトナ女子\", \"真心たーっぷり\", \"均整取れた美しさ\", \"男のロマン♪\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 1,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 129,
+      "therapist_name": "真琴",
+      "tags": "[\"３０代オトナ女子\", \"真心たーっぷり\", \"均整取れた美しさ\", \"男のロマン♪\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 1,
@@ -6535,8 +7336,8 @@
       "therapist_name": "真琴",
       "tags": "[\"３０代オトナ女子\", \"真心たーっぷり\", \"均整取れた美しさ\", \"男のロマン♪\"]",
       "hour_utc": 18,
-      "total_checks": 4,
-      "booked_checks": 2,
+      "total_checks": 5,
+      "booked_checks": 3,
       "hour_jst": 27
     },
     {
@@ -6579,6 +7380,15 @@
       "therapist_id": 131,
       "therapist_name": "高宮",
       "tags": "[\"４０代オトナ女子\", \"美しきビーナス\", \"女優フェイス\", \"心が満たされる\", \"事前予約必須\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 131,
+      "therapist_name": "高宮",
+      "tags": "[\"４０代オトナ女子\", \"美しきビーナス\", \"女優フェイス\", \"心が満たされる\", \"事前予約必須\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 1,
@@ -6589,7 +7399,7 @@
       "therapist_name": "高宮",
       "tags": "[\"４０代オトナ女子\", \"美しきビーナス\", \"女優フェイス\", \"心が満たされる\", \"事前予約必須\"]",
       "hour_utc": 18,
-      "total_checks": 2,
+      "total_checks": 3,
       "booked_checks": 1,
       "hour_jst": 27
     },
@@ -6651,6 +7461,15 @@
       "therapist_id": 141,
       "therapist_name": "綾野",
       "tags": "[\"３０代オトナ女子\", \"見惚れる美貌\", \"正統派美人\", \"美しきボディライン♡\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 141,
+      "therapist_name": "綾野",
+      "tags": "[\"３０代オトナ女子\", \"見惚れる美貌\", \"正統派美人\", \"美しきボディライン♡\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 1,
@@ -6661,7 +7480,7 @@
       "therapist_name": "綾野",
       "tags": "[\"３０代オトナ女子\", \"見惚れる美貌\", \"正統派美人\", \"美しきボディライン♡\"]",
       "hour_utc": 18,
-      "total_checks": 2,
+      "total_checks": 3,
       "booked_checks": 2,
       "hour_jst": 27
     },
@@ -6777,9 +7596,18 @@
       "therapist_id": 158,
       "therapist_name": "愛咲",
       "tags": "[\"高揚感MAX\", \"釘付け間違いナシ\", \"視線♡奪われる\", \"男受けは必然的♡\", \"事前予約必須\"]",
-      "hour_utc": 18,
-      "total_checks": 2,
+      "hour_utc": 15,
+      "total_checks": 1,
       "booked_checks": 1,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 158,
+      "therapist_name": "愛咲",
+      "tags": "[\"高揚感MAX\", \"釘付け間違いナシ\", \"視線♡奪われる\", \"男受けは必然的♡\", \"事前予約必須\"]",
+      "hour_utc": 18,
+      "total_checks": 3,
+      "booked_checks": 2,
       "hour_jst": 27
     },
     {
@@ -6831,6 +7659,15 @@
       "therapist_id": 159,
       "therapist_name": "日比野",
       "tags": "[\"女性的魅力♡\", \"心地よいひと時お約束\", \"知れば知るほど魅力的\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 159,
+      "therapist_name": "日比野",
+      "tags": "[\"女性的魅力♡\", \"心地よいひと時お約束\", \"知れば知るほど魅力的\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 0,
@@ -6841,7 +7678,7 @@
       "therapist_name": "日比野",
       "tags": "[\"女性的魅力♡\", \"心地よいひと時お約束\", \"知れば知るほど魅力的\"]",
       "hour_utc": 18,
-      "total_checks": 1,
+      "total_checks": 2,
       "booked_checks": 0,
       "hour_jst": 27
     },
@@ -7011,8 +7848,17 @@
       "therapist_id": 169,
       "therapist_name": "五野上",
       "tags": "[\"３０代オトナ女子\", \"美オーラ♡\", \"濃密な２人だけの時間♡\", \"甘く攻める小悪魔な指先\", \"麗らかで美艶\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 169,
+      "therapist_name": "五野上",
+      "tags": "[\"３０代オトナ女子\", \"美オーラ♡\", \"濃密な２人だけの時間♡\", \"甘く攻める小悪魔な指先\", \"麗らかで美艶\"]",
       "hour_utc": 18,
-      "total_checks": 2,
+      "total_checks": 3,
       "booked_checks": 1,
       "hour_jst": 27
     },
@@ -7065,6 +7911,15 @@
       "therapist_id": 172,
       "therapist_name": "川村",
       "tags": "[\"３０代オトナ女子\", \"ギャップ施術に翻弄♡\", \"女性らしい曲線美\", \"萌えあがるマブイ淑女\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 172,
+      "therapist_name": "川村",
+      "tags": "[\"３０代オトナ女子\", \"ギャップ施術に翻弄♡\", \"女性らしい曲線美\", \"萌えあがるマブイ淑女\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 0,
@@ -7075,7 +7930,7 @@
       "therapist_name": "川村",
       "tags": "[\"３０代オトナ女子\", \"ギャップ施術に翻弄♡\", \"女性らしい曲線美\", \"萌えあがるマブイ淑女\"]",
       "hour_utc": 18,
-      "total_checks": 4,
+      "total_checks": 5,
       "booked_checks": 0,
       "hour_jst": 27
     },
@@ -7114,6 +7969,24 @@
       "total_checks": 1,
       "booked_checks": 0,
       "hour_jst": 23
+    },
+    {
+      "therapist_id": 174,
+      "therapist_name": "藤原",
+      "tags": "[\"３０代オトナ女子\", \"微笑みの天使\", \"ハマらず居られるか？！\", \"ヒートアップ熱々です\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 1,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 174,
+      "therapist_name": "藤原",
+      "tags": "[\"３０代オトナ女子\", \"微笑みの天使\", \"ハマらず居られるか？！\", \"ヒートアップ熱々です\"]",
+      "hour_utc": 18,
+      "total_checks": 1,
+      "booked_checks": 1,
+      "hour_jst": 27
     },
     {
       "therapist_id": 174,
@@ -7173,6 +8046,15 @@
       "therapist_id": 182,
       "therapist_name": "三葉",
       "tags": "[\"女性的魅力♡\", \"視線♡奪われる\", \"20代オトナ女子\", \"異彩を放つ淑女\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 182,
+      "therapist_name": "三葉",
+      "tags": "[\"女性的魅力♡\", \"視線♡奪われる\", \"20代オトナ女子\", \"異彩を放つ淑女\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 0,
@@ -7183,7 +8065,7 @@
       "therapist_name": "三葉",
       "tags": "[\"女性的魅力♡\", \"視線♡奪われる\", \"20代オトナ女子\", \"異彩を放つ淑女\"]",
       "hour_utc": 18,
-      "total_checks": 2,
+      "total_checks": 3,
       "booked_checks": 0,
       "hour_jst": 27
     },
@@ -7294,6 +8176,15 @@
       "total_checks": 1,
       "booked_checks": 0,
       "hour_jst": 23
+    },
+    {
+      "therapist_id": 192,
+      "therapist_name": "夢乃",
+      "tags": "[\"３０代オトナ女子\", \"凛とした美しさ\", \"魅力的な感性\", \"穏やかな雰囲気\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
     },
     {
       "therapist_id": 192,
@@ -7380,6 +8271,15 @@
       "therapist_id": 196,
       "therapist_name": "加賀美",
       "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"癒しクイーン\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 196,
+      "therapist_name": "加賀美",
+      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"癒しクイーン\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 0,
@@ -7390,8 +8290,8 @@
       "therapist_name": "加賀美",
       "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"癒しクイーン\"]",
       "hour_utc": 18,
-      "total_checks": 1,
-      "booked_checks": 1,
+      "total_checks": 2,
+      "booked_checks": 2,
       "hour_jst": 27
     },
     {
@@ -7479,6 +8379,15 @@
       "therapist_id": 205,
       "therapist_name": "西沢",
       "tags": "[\"３０代オトナ女子\", \"優しい雰囲気\", \"愛嬌☆魅力的\", \"色気抜群\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 205,
+      "therapist_name": "西沢",
+      "tags": "[\"３０代オトナ女子\", \"優しい雰囲気\", \"愛嬌☆魅力的\", \"色気抜群\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 0,
@@ -7551,10 +8460,28 @@
       "therapist_id": 214,
       "therapist_name": "白石",
       "tags": "[\"４０代オトナ女子\", \"ホスピタリティ溢れてます\", \"反則級の愛くるしさ\", \"抑えられないこの昂ぶり\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 214,
+      "therapist_name": "白石",
+      "tags": "[\"４０代オトナ女子\", \"ホスピタリティ溢れてます\", \"反則級の愛くるしさ\", \"抑えられないこの昂ぶり\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 0,
       "hour_jst": 25
+    },
+    {
+      "therapist_id": 214,
+      "therapist_name": "白石",
+      "tags": "[\"４０代オトナ女子\", \"ホスピタリティ溢れてます\", \"反則級の愛くるしさ\", \"抑えられないこの昂ぶり\"]",
+      "hour_utc": 18,
+      "total_checks": 1,
+      "booked_checks": 1,
+      "hour_jst": 27
     },
     {
       "therapist_id": 214,
@@ -7758,6 +8685,15 @@
       "therapist_id": 231,
       "therapist_name": "駒井",
       "tags": "[\"万感の包容力\", \"穏やかな雰囲気\", \"しっとり優しい系\", \"穏和に尽くす\", \"至福のひととき\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 231,
+      "therapist_name": "駒井",
+      "tags": "[\"万感の包容力\", \"穏やかな雰囲気\", \"しっとり優しい系\", \"穏和に尽くす\", \"至福のひととき\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 0,
@@ -7768,7 +8704,7 @@
       "therapist_name": "駒井",
       "tags": "[\"万感の包容力\", \"穏やかな雰囲気\", \"しっとり優しい系\", \"穏和に尽くす\", \"至福のひととき\"]",
       "hour_utc": 18,
-      "total_checks": 1,
+      "total_checks": 2,
       "booked_checks": 0,
       "hour_jst": 27
     },
@@ -7798,6 +8734,15 @@
       "total_checks": 1,
       "booked_checks": 1,
       "hour_jst": 9
+    },
+    {
+      "therapist_id": 240,
+      "therapist_name": "初音",
+      "tags": "[\"豊満body\", \"彼女にしたい系\", \"濃密な２人だけの時間♡\", \"至福のひととき\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
     },
     {
       "therapist_id": 240,
@@ -7861,6 +8806,15 @@
       "total_checks": 2,
       "booked_checks": 0,
       "hour_jst": 21
+    },
+    {
+      "therapist_id": 241,
+      "therapist_name": "樹里",
+      "tags": "[\"４０代オトナ女子\", \"屈指のない笑顔\", \"オ・ト・ナの魅力♡\", \"妖艶な四十路\", \"FカップはフルーティーのF\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
     },
     {
       "therapist_id": 241,
@@ -7983,6 +8937,15 @@
       "therapist_id": 249,
       "therapist_name": "春乃",
       "tags": "[\"３０代オトナ女子\", \"オ・ト・ナの魅力♡\", \"ほっと一息癒し系\", \"明るく気さくな女性\", \"事前予約必須\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 249,
+      "therapist_name": "春乃",
+      "tags": "[\"３０代オトナ女子\", \"オ・ト・ナの魅力♡\", \"ほっと一息癒し系\", \"明るく気さくな女性\", \"事前予約必須\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 0,
@@ -7993,7 +8956,7 @@
       "therapist_name": "春乃",
       "tags": "[\"３０代オトナ女子\", \"オ・ト・ナの魅力♡\", \"ほっと一息癒し系\", \"明るく気さくな女性\", \"事前予約必須\"]",
       "hour_utc": 18,
-      "total_checks": 1,
+      "total_checks": 2,
       "booked_checks": 0,
       "hour_jst": 27
     },
@@ -8100,6 +9063,15 @@
       "therapist_id": 253,
       "therapist_name": "大谷",
       "tags": "[\"無邪気な笑顔と大人びた魅力\", \"華奢な美魔女\", \"癒し♡おっとり\", \"ドキドキが止まりません\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 253,
+      "therapist_name": "大谷",
+      "tags": "[\"無邪気な笑顔と大人びた魅力\", \"華奢な美魔女\", \"癒し♡おっとり\", \"ドキドキが止まりません\"]",
       "hour_utc": 18,
       "total_checks": 2,
       "booked_checks": 2,
@@ -8230,6 +9202,15 @@
       "total_checks": 2,
       "booked_checks": 0,
       "hour_jst": 21
+    },
+    {
+      "therapist_id": 259,
+      "therapist_name": "氷川",
+      "tags": "[\"高揚感MAX\", \"”美形”セラピ\", \"控えめにいっても最高\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
     },
     {
       "therapist_id": 259,
@@ -8334,6 +9315,15 @@
       "therapist_id": 263,
       "therapist_name": "神木",
       "tags": "[\"NEW\", \"３０代オトナ女子\", \"飾らず気取らない\", \"伝説の幕開け\", \"事前予約必須\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 263,
+      "therapist_name": "神木",
+      "tags": "[\"NEW\", \"３０代オトナ女子\", \"飾らず気取らない\", \"伝説の幕開け\", \"事前予約必須\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 1,
@@ -8361,8 +9351,17 @@
       "therapist_id": 266,
       "therapist_name": "椎名",
       "tags": "[\"NEW\", \"高揚感MAX\", \"癒しの女神\", \"彼女にしたい系\", \"男受けは必然的♡\"]",
-      "hour_utc": 18,
+      "hour_utc": 15,
       "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 266,
+      "therapist_name": "椎名",
+      "tags": "[\"NEW\", \"高揚感MAX\", \"癒しの女神\", \"彼女にしたい系\", \"男受けは必然的♡\"]",
+      "hour_utc": 18,
+      "total_checks": 2,
       "booked_checks": 0,
       "hour_jst": 27
     },
@@ -8383,6 +9382,15 @@
       "total_checks": 1,
       "booked_checks": 1,
       "hour_jst": 9
+    },
+    {
+      "therapist_id": 267,
+      "therapist_name": "田所",
+      "tags": "[\"穏やかな雰囲気\", \"釘付け間違いナシ\", \"控えめにいっても最高\", \"驚異のHカップ\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
     },
     {
       "therapist_id": 267,
@@ -8442,6 +9450,15 @@
       "therapist_id": 268,
       "therapist_name": "三浦",
       "tags": "[\"NEW\", \"神様からの贈り物Ｆカップ\", \"吐息が伝わる距離感\", \"萌えあがるマブイ淑女\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 268,
+      "therapist_name": "三浦",
+      "tags": "[\"NEW\", \"神様からの贈り物Ｆカップ\", \"吐息が伝わる距離感\", \"萌えあがるマブイ淑女\"]",
       "hour_utc": 16,
       "total_checks": 1,
       "booked_checks": 0,
@@ -8490,6 +9507,24 @@
       "hour_utc": 18,
       "total_checks": 2,
       "booked_checks": 0,
+      "hour_jst": 27
+    },
+    {
+      "therapist_id": 271,
+      "therapist_name": "柊",
+      "tags": "[\"NEW\", \"３０代オトナ女子\", \"ふわふわ巨乳\", \"きれいなG胸\"]",
+      "hour_utc": 15,
+      "total_checks": 1,
+      "booked_checks": 0,
+      "hour_jst": 24
+    },
+    {
+      "therapist_id": 271,
+      "therapist_name": "柊",
+      "tags": "[\"NEW\", \"３０代オトナ女子\", \"ふわふわ巨乳\", \"きれいなG胸\"]",
+      "hour_utc": 18,
+      "total_checks": 1,
+      "booked_checks": 1,
       "hour_jst": 27
     }
   ],
@@ -8651,13 +9686,6 @@
     {
       "therapist_id": 268,
       "name": "三浦",
-      "weekday": "水",
-      "weekday_num": 3,
-      "shift_count": 1
-    },
-    {
-      "therapist_id": 268,
-      "name": "三浦",
       "weekday": "木",
       "weekday_num": 4,
       "shift_count": 1
@@ -8744,7 +9772,7 @@
       "name": "五野上",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 2
+      "shift_count": 3
     },
     {
       "therapist_id": 169,
@@ -8917,13 +9945,6 @@
     {
       "therapist_id": 240,
       "name": "初音",
-      "weekday": "水",
-      "weekday_num": 3,
-      "shift_count": 1
-    },
-    {
-      "therapist_id": 240,
-      "name": "初音",
       "weekday": "金",
       "weekday_num": 5,
       "shift_count": 3
@@ -8941,6 +9962,13 @@
       "weekday": "火",
       "weekday_num": 2,
       "shift_count": 2
+    },
+    {
+      "therapist_id": 196,
+      "name": "加賀美",
+      "weekday": "水",
+      "weekday_num": 3,
+      "shift_count": 1
     },
     {
       "therapist_id": 196,
@@ -8982,7 +10010,7 @@
       "name": "夏川",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 2
+      "shift_count": 1
     },
     {
       "therapist_id": 85,
@@ -9066,7 +10094,7 @@
       "name": "夢乃",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 2
+      "shift_count": 1
     },
     {
       "therapist_id": 192,
@@ -9115,7 +10143,7 @@
       "name": "大谷",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 2
+      "shift_count": 1
     },
     {
       "therapist_id": 253,
@@ -9344,6 +10372,13 @@
     {
       "therapist_id": 172,
       "name": "川村",
+      "weekday": "水",
+      "weekday_num": 3,
+      "shift_count": 1
+    },
+    {
+      "therapist_id": 172,
+      "name": "川村",
       "weekday": "木",
       "weekday_num": 4,
       "shift_count": 4
@@ -9423,7 +10458,7 @@
       "name": "愛咲",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 1
+      "shift_count": 2
     },
     {
       "therapist_id": 158,
@@ -9678,6 +10713,13 @@
       "shift_count": 1
     },
     {
+      "therapist_id": 271,
+      "name": "柊",
+      "weekday": "水",
+      "weekday_num": 3,
+      "shift_count": 1
+    },
+    {
       "therapist_id": 29,
       "name": "桜",
       "weekday": "日",
@@ -9752,7 +10794,7 @@
       "name": "梅澤",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 3
+      "shift_count": 2
     },
     {
       "therapist_id": 5,
@@ -9774,6 +10816,13 @@
       "weekday": "土",
       "weekday_num": 6,
       "shift_count": 3
+    },
+    {
+      "therapist_id": 266,
+      "name": "椎名",
+      "weekday": "水",
+      "weekday_num": 3,
+      "shift_count": 1
     },
     {
       "therapist_id": 266,
@@ -9809,13 +10858,6 @@
       "weekday": "火",
       "weekday_num": 2,
       "shift_count": 2
-    },
-    {
-      "therapist_id": 241,
-      "name": "樹里",
-      "weekday": "水",
-      "weekday_num": 3,
-      "shift_count": 1
     },
     {
       "therapist_id": 241,
@@ -9876,6 +10918,13 @@
     {
       "therapist_id": 13,
       "name": "水無瀬",
+      "weekday": "水",
+      "weekday_num": 3,
+      "shift_count": 1
+    },
+    {
+      "therapist_id": 13,
+      "name": "水無瀬",
       "weekday": "土",
       "weekday_num": 6,
       "shift_count": 1
@@ -9893,13 +10942,6 @@
       "weekday": "火",
       "weekday_num": 2,
       "shift_count": 3
-    },
-    {
-      "therapist_id": 259,
-      "name": "氷川",
-      "weekday": "水",
-      "weekday_num": 3,
-      "shift_count": 1
     },
     {
       "therapist_id": 259,
@@ -9981,13 +11023,6 @@
     {
       "therapist_id": 267,
       "name": "田所",
-      "weekday": "水",
-      "weekday_num": 3,
-      "shift_count": 1
-    },
-    {
-      "therapist_id": 267,
-      "name": "田所",
       "weekday": "金",
       "weekday_num": 5,
       "shift_count": 3
@@ -10004,7 +11039,7 @@
       "name": "白石",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 1
+      "shift_count": 2
     },
     {
       "therapist_id": 214,
@@ -10191,13 +11226,6 @@
     {
       "therapist_id": 263,
       "name": "神木",
-      "weekday": "水",
-      "weekday_num": 3,
-      "shift_count": 1
-    },
-    {
-      "therapist_id": 263,
-      "name": "神木",
       "weekday": "木",
       "weekday_num": 4,
       "shift_count": 2
@@ -10271,13 +11299,6 @@
       "weekday": "火",
       "weekday_num": 2,
       "shift_count": 3
-    },
-    {
-      "therapist_id": 60,
-      "name": "花山",
-      "weekday": "水",
-      "weekday_num": 3,
-      "shift_count": 1
     },
     {
       "therapist_id": 60,
@@ -10326,7 +11347,7 @@
       "name": "藤原",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 1
+      "shift_count": 2
     },
     {
       "therapist_id": 174,
@@ -10354,7 +11375,7 @@
       "name": "西沢",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 3
+      "shift_count": 2
     },
     {
       "therapist_id": 205,
@@ -10382,6 +11403,13 @@
       "name": "観月",
       "weekday": "月",
       "weekday_num": 1,
+      "shift_count": 1
+    },
+    {
+      "therapist_id": 96,
+      "name": "観月",
+      "weekday": "水",
+      "weekday_num": 3,
       "shift_count": 1
     },
     {
@@ -10550,7 +11578,7 @@
       "name": "高宮",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 2
+      "shift_count": 3
     },
     {
       "therapist_id": 131,
@@ -10641,7 +11669,7 @@
       "name": "高橋",
       "weekday": "水",
       "weekday_num": 3,
-      "shift_count": 3
+      "shift_count": 2
     },
     {
       "therapist_id": 4,
@@ -12279,6 +13307,12 @@
       "booked_count": 5,
       "avg_hours_to_book": 9.84,
       "min_hours_to_book": 9.84
+    },
+    {
+      "schedule_date": "2026-12-16",
+      "booked_count": 3,
+      "avg_hours_to_book": 3.42,
+      "min_hours_to_book": 3.42
     }
   ],
   "tag_popularity": [
@@ -12288,14 +13322,14 @@
       "count": 1
     },
     {
-      "tag": "きれいなG胸",
+      "tag": "癖になる淑女感♡",
       "avg_hours": 3.37,
       "count": 1
     },
     {
-      "tag": "癖になる淑女感♡",
-      "avg_hours": 3.37,
-      "count": 1
+      "tag": "きれいなG胸",
+      "avg_hours": 3.4,
+      "count": 2
     },
     {
       "tag": "キャリア満点",
@@ -12350,6 +13384,11 @@
     {
       "tag": "これぞ究極の癒し!!",
       "avg_hours": 5.68,
+      "count": 2
+    },
+    {
+      "tag": "ふわふわ巨乳",
+      "avg_hours": 6.02,
       "count": 2
     },
     {
@@ -12413,6 +13452,11 @@
       "count": 4
     },
     {
+      "tag": "NEW",
+      "avg_hours": 7.15,
+      "count": 7
+    },
+    {
       "tag": "控えめにいっても最高",
       "avg_hours": 7.21,
       "count": 2
@@ -12451,11 +13495,6 @@
       "tag": "指名本数上位",
       "avg_hours": 7.73,
       "count": 1
-    },
-    {
-      "tag": "NEW",
-      "avg_hours": 7.77,
-      "count": 6
     },
     {
       "tag": "清涼感",
@@ -12504,7 +13543,7 @@
     },
     {
       "tag": "４０代オトナ女子",
-      "avg_hours": 8.51,
+      "avg_hours": 8.5,
       "count": 18
     },
     {
@@ -12521,11 +13560,6 @@
       "tag": "丁寧で接客レベチ",
       "avg_hours": 8.62,
       "count": 4
-    },
-    {
-      "tag": "ふわふわ巨乳",
-      "avg_hours": 8.62,
-      "count": 1
     },
     {
       "tag": "溢れ出る母性",
@@ -12693,9 +13727,19 @@
       "count": 3
     },
     {
+      "tag": "癒しクイーン",
+      "avg_hours": 9.61,
+      "count": 1
+    },
+    {
       "tag": "美しきビーナス",
       "avg_hours": 9.66,
       "count": 2
+    },
+    {
+      "tag": "夢中にさせちゃうぞ♡",
+      "avg_hours": 9.69,
+      "count": 4
     },
     {
       "tag": "オトコ心をlockON",
@@ -12703,14 +13747,9 @@
       "count": 1
     },
     {
-      "tag": "癒しクイーン",
+      "tag": "３０代オトナ女子",
       "avg_hours": 9.71,
-      "count": 1
-    },
-    {
-      "tag": "夢中にさせちゃうぞ♡",
-      "avg_hours": 9.72,
-      "count": 4
+      "count": 47
     },
     {
       "tag": "美しさと感性が交差する",
@@ -12726,11 +13765,6 @@
       "tag": "業界殿堂入り",
       "avg_hours": 9.84,
       "count": 2
-    },
-    {
-      "tag": "３０代オトナ女子",
-      "avg_hours": 9.85,
-      "count": 46
     },
     {
       "tag": "包み込む優しさ",
@@ -12773,6 +13807,11 @@
       "count": 3
     },
     {
+      "tag": "ホスピタリティ溢れてます",
+      "avg_hours": 10.08,
+      "count": 3
+    },
+    {
       "tag": "女性らしい曲線美",
       "avg_hours": 10.08,
       "count": 2
@@ -12781,11 +13820,6 @@
       "tag": "ハマらず居られるか？！",
       "avg_hours": 10.1,
       "count": 4
-    },
-    {
-      "tag": "ホスピタリティ溢れてます",
-      "avg_hours": 10.12,
-      "count": 3
     },
     {
       "tag": "吐息が伝わる距離感",
@@ -12838,14 +13872,19 @@
       "count": 1
     },
     {
+      "tag": "反則級の愛くるしさ",
+      "avg_hours": 10.61,
+      "count": 2
+    },
+    {
+      "tag": "抑えられないこの昂ぶり",
+      "avg_hours": 10.62,
+      "count": 1
+    },
+    {
       "tag": "上品な雰囲気",
       "avg_hours": 10.64,
       "count": 4
-    },
-    {
-      "tag": "反則級の愛くるしさ",
-      "avg_hours": 10.66,
-      "count": 2
     },
     {
       "tag": "綺麗な瞳",
@@ -12865,11 +13904,6 @@
     {
       "tag": "使用条件はコメント参照",
       "avg_hours": 10.71,
-      "count": 1
-    },
-    {
-      "tag": "抑えられないこの昂ぶり",
-      "avg_hours": 10.73,
       "count": 1
     },
     {
@@ -13073,49 +14107,15 @@
       "count": 1
     }
   ],
-  "newcomers": [],
+  "newcomers": [
+    {
+      "therapist_id": 271,
+      "name": "柊",
+      "first_seen": "2026-12-16 15:03:07"
+    }
+  ],
   "info_schedule_today": [],
   "weekly_schedule_all": [
-    {
-      "therapist_id": 18,
-      "therapist_name": "高柳",
-      "tags": "[\"３０代オトナ女子\", \"完！全！に虜に\", \"圧倒的リピート率\", \"ウルトラGカップ\", \"事前予約必須\"]",
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": "09:30",
-      "end_time": "16:15",
-      "status": "working"
-    },
-    {
-      "therapist_id": 111,
-      "therapist_name": "岩崎",
-      "tags": "[\"３０代オトナ女子\", \"イタズラ好き\", \"指名本数上位\", \"これぞ究極の癒し!!\", \"事前予約必須\"]",
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": "10:00",
-      "end_time": "16:00",
-      "status": "working"
-    },
-    {
-      "therapist_id": 129,
-      "therapist_name": "真琴",
-      "tags": "[\"３０代オトナ女子\", \"真心たーっぷり\", \"均整取れた美しさ\", \"男のロマン♪\"]",
-      "schedule_date": "2026-12-16",
-      "location": "蕨ルーム",
-      "start_time": "10:00",
-      "end_time": "16:00",
-      "status": "working"
-    },
-    {
-      "therapist_id": 48,
-      "therapist_name": "水原",
-      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"美人魔術師\", \"華奢×爆乳\", \"事前予約必須\"]",
-      "schedule_date": "2026-12-16",
-      "location": "蕨ルーム",
-      "start_time": "10:30",
-      "end_time": "16:30",
-      "status": "working"
-    },
     {
       "therapist_id": 131,
       "therapist_name": "高宮",
@@ -13137,36 +14137,6 @@
       "status": "working"
     },
     {
-      "therapist_id": 196,
-      "therapist_name": "加賀美",
-      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"癒しクイーン\"]",
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": "11:00",
-      "end_time": "18:00",
-      "status": "working"
-    },
-    {
-      "therapist_id": 174,
-      "therapist_name": "藤原",
-      "tags": "[\"３０代オトナ女子\", \"微笑みの天使\", \"ハマらず居られるか？！\", \"ヒートアップ熱々です\"]",
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": "12:00",
-      "end_time": "22:00",
-      "status": "working"
-    },
-    {
-      "therapist_id": 214,
-      "therapist_name": "白石",
-      "tags": "[\"４０代オトナ女子\", \"ホスピタリティ溢れてます\", \"反則級の愛くるしさ\", \"抑えられないこの昂ぶり\"]",
-      "schedule_date": "2026-12-16",
-      "location": "赤羽ルーム",
-      "start_time": "12:00",
-      "end_time": "18:00",
-      "status": "working"
-    },
-    {
       "therapist_id": 172,
       "therapist_name": "川村",
       "tags": "[\"３０代オトナ女子\", \"ギャップ施術に翻弄♡\", \"女性らしい曲線美\", \"萌えあがるマブイ淑女\"]",
@@ -13174,16 +14144,6 @@
       "location": "赤羽ルーム",
       "start_time": "15:30",
       "end_time": "24:00",
-      "status": "working"
-    },
-    {
-      "therapist_id": 17,
-      "therapist_name": "一ノ瀬",
-      "tags": "[\"３０代オトナ女子\", \"レジェンド級セラピスト\", \"業界殿堂入り\", \"五つ星★\", \"事前予約必須\"]",
-      "schedule_date": "2026-12-16",
-      "location": "蕨ルーム",
-      "start_time": "17:00",
-      "end_time": "23:00",
       "status": "working"
     },
     {
@@ -13267,6 +14227,36 @@
       "status": "fully_booked"
     },
     {
+      "therapist_id": 17,
+      "therapist_name": "一ノ瀬",
+      "tags": "[\"３０代オトナ女子\", \"レジェンド級セラピスト\", \"業界殿堂入り\", \"五つ星★\", \"事前予約必須\"]",
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null,
+      "status": "fully_booked"
+    },
+    {
+      "therapist_id": 18,
+      "therapist_name": "高柳",
+      "tags": "[\"３０代オトナ女子\", \"完！全！に虜に\", \"圧倒的リピート率\", \"ウルトラGカップ\", \"事前予約必須\"]",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "status": "fully_booked"
+    },
+    {
+      "therapist_id": 48,
+      "therapist_name": "水原",
+      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"美人魔術師\", \"華奢×爆乳\", \"事前予約必須\"]",
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null,
+      "status": "fully_booked"
+    },
+    {
       "therapist_id": 110,
       "therapist_name": "佐伯",
       "tags": "[\"３０代オトナ女子\", \"殿方歓喜Gカップ美女\", \"上品な雰囲気\", \"これぞ究極の癒し!!\", \"事前予約必須\"]",
@@ -13277,9 +14267,69 @@
       "status": "fully_booked"
     },
     {
+      "therapist_id": 111,
+      "therapist_name": "岩崎",
+      "tags": "[\"３０代オトナ女子\", \"イタズラ好き\", \"指名本数上位\", \"これぞ究極の癒し!!\", \"事前予約必須\"]",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "status": "fully_booked"
+    },
+    {
+      "therapist_id": 129,
+      "therapist_name": "真琴",
+      "tags": "[\"３０代オトナ女子\", \"真心たーっぷり\", \"均整取れた美しさ\", \"男のロマン♪\"]",
+      "schedule_date": "2026-12-16",
+      "location": "蕨ルーム",
+      "start_time": null,
+      "end_time": null,
+      "status": "fully_booked"
+    },
+    {
       "therapist_id": 158,
       "therapist_name": "愛咲",
       "tags": "[\"高揚感MAX\", \"釘付け間違いナシ\", \"視線♡奪われる\", \"男受けは必然的♡\", \"事前予約必須\"]",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "status": "fully_booked"
+    },
+    {
+      "therapist_id": 174,
+      "therapist_name": "藤原",
+      "tags": "[\"３０代オトナ女子\", \"微笑みの天使\", \"ハマらず居られるか？！\", \"ヒートアップ熱々です\"]",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "status": "fully_booked"
+    },
+    {
+      "therapist_id": 196,
+      "therapist_name": "加賀美",
+      "tags": "[\"３０代オトナ女子\", \"夢中にさせちゃうぞ♡\", \"癒しクイーン\"]",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "status": "fully_booked"
+    },
+    {
+      "therapist_id": 214,
+      "therapist_name": "白石",
+      "tags": "[\"４０代オトナ女子\", \"ホスピタリティ溢れてます\", \"反則級の愛くるしさ\", \"抑えられないこの昂ぶり\"]",
+      "schedule_date": "2026-12-16",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "status": "fully_booked"
+    },
+    {
+      "therapist_id": 271,
+      "therapist_name": "柊",
+      "tags": "[\"NEW\", \"３０代オトナ女子\", \"ふわふわ巨乳\", \"きれいなG胸\"]",
       "schedule_date": "2026-12-16",
       "location": "赤羽ルーム",
       "start_time": null,
@@ -13677,6 +14727,16 @@
       "status": "working"
     },
     {
+      "therapist_id": 268,
+      "therapist_name": "三浦",
+      "tags": "[\"NEW\", \"神様からの贈り物Ｆカップ\", \"吐息が伝わる距離感\", \"萌えあがるマブイ淑女\"]",
+      "schedule_date": "2026-12-18",
+      "location": "赤羽ルーム",
+      "start_time": "18:00",
+      "end_time": "28:00",
+      "status": "working"
+    },
+    {
       "therapist_id": 129,
       "therapist_name": "真琴",
       "tags": "[\"３０代オトナ女子\", \"真心たーっぷり\", \"均整取れた美しさ\", \"男のロマン♪\"]",
@@ -13767,16 +14827,6 @@
       "status": "fully_booked"
     },
     {
-      "therapist_id": 268,
-      "therapist_name": "三浦",
-      "tags": "[\"NEW\", \"神様からの贈り物Ｆカップ\", \"吐息が伝わる距離感\", \"萌えあがるマブイ淑女\"]",
-      "schedule_date": "2026-12-18",
-      "location": "赤羽ルーム",
-      "start_time": null,
-      "end_time": null,
-      "status": "fully_booked"
-    },
-    {
       "therapist_id": 100,
       "therapist_name": "三上",
       "tags": "[\"３０代オトナ女子\", \"圧倒的リピート率\", \"夢中にさせちゃうぞ♡\", \"萌えあがるマブイ淑女\", \"事前予約必須\"]",
@@ -13807,13 +14857,13 @@
       "status": "working"
     },
     {
-      "therapist_id": 268,
-      "therapist_name": "三浦",
-      "tags": "[\"NEW\", \"神様からの贈り物Ｆカップ\", \"吐息が伝わる距離感\", \"萌えあがるマブイ淑女\"]",
+      "therapist_id": 271,
+      "therapist_name": "柊",
+      "tags": "[\"NEW\", \"３０代オトナ女子\", \"ふわふわ巨乳\", \"きれいなG胸\"]",
       "schedule_date": "2026-12-19",
       "location": "赤羽ルーム",
-      "start_time": "12:00",
-      "end_time": "18:00",
+      "start_time": "13:00",
+      "end_time": "23:00",
       "status": "working"
     },
     {
@@ -13920,6 +14970,16 @@
       "therapist_id": 18,
       "therapist_name": "高柳",
       "tags": "[\"３０代オトナ女子\", \"完！全！に虜に\", \"圧倒的リピート率\", \"ウルトラGカップ\", \"事前予約必須\"]",
+      "schedule_date": "2026-12-19",
+      "location": "赤羽ルーム",
+      "start_time": null,
+      "end_time": null,
+      "status": "fully_booked"
+    },
+    {
+      "therapist_id": 268,
+      "therapist_name": "三浦",
+      "tags": "[\"NEW\", \"神様からの贈り物Ｆカップ\", \"吐息が伝わる距離感\", \"萌えあがるマブイ淑女\"]",
       "schedule_date": "2026-12-19",
       "location": "赤羽ルーム",
       "start_time": null,
@@ -14132,13 +15192,13 @@
       "schedule_date": "2026-12-16",
       "location": "蕨ルーム",
       "total": 5,
-      "booked": 1
+      "booked": 4
     },
     {
       "schedule_date": "2026-12-16",
       "location": "赤羽ルーム",
-      "total": 16,
-      "booked": 2
+      "total": 17,
+      "booked": 8
     },
     {
       "schedule_date": "2026-12-17",
@@ -14162,7 +15222,7 @@
       "schedule_date": "2026-12-18",
       "location": "赤羽ルーム",
       "total": 19,
-      "booked": 2
+      "booked": 1
     },
     {
       "schedule_date": "2026-12-19",
@@ -14173,8 +15233,8 @@
     {
       "schedule_date": "2026-12-19",
       "location": "赤羽ルーム",
-      "total": 12,
-      "booked": 1
+      "total": 13,
+      "booked": 2
     },
     {
       "schedule_date": "2026-12-20",
